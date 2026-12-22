@@ -5,6 +5,7 @@ GH 분양은 청약홈에 올라온다.
 """
 from __future__ import annotations
 
+import time
 from typing import List
 
 from core.classify import classify_targets, normalize_region, parse_date
@@ -15,7 +16,10 @@ from core.models import Notice
 NAME = "GH"
 HOST = "https://apply.gh.or.kr"
 REFERER = HOST + "/co/coa/selectMainView.do"
-SECTIONS = ["sr7150", "sr7155"]  # 임대주택, 매입임대
+SECTIONS = ["sr7150", "sr7155"]
+SECTION_NAMES = {"sr7150": "임대주택", "sr7155": "매입임대"}
+GAP = 5  # 두 목록 사이에 쉬는 시간(초)
+warning = ""  # 마지막 수집에서 일부만 실패했을 때의 설명
 
 
 def parse(html: str, section: str) -> List[Notice]:
@@ -46,8 +50,20 @@ def parse(html: str, section: str) -> List[Notice]:
 
 
 def collect() -> List[Notice]:
+    """목록 하나가 실패해도 나머지는 살린다. 실패한 목록은 warning 에 적는다."""
+    global warning
+    warning = ""
     notices: List[Notice] = []
-    for section in SECTIONS:
-        html = fetch(f"{HOST}/sb/sr/{section}/selectPbancRentHouseList.do", data={}, referer=REFERER)
-        notices.extend(require_rows(parse(html, section), f"GH 청약센터 {section}"))
+    errors: List[str] = []
+    for i, section in enumerate(SECTIONS):
+        if i:
+            time.sleep(GAP)
+        try:
+            html = fetch(f"{HOST}/sb/sr/{section}/selectPbancRentHouseList.do", data={}, referer=REFERER)
+            notices.extend(require_rows(parse(html, section), f"GH 청약센터 {section}"))
+        except RuntimeError as e:
+            errors.append(f"{SECTION_NAMES[section]} 목록 실패: {e}")
+    if not notices:
+        raise RuntimeError("; ".join(errors))
+    warning = "; ".join(errors)
     return notices

@@ -29,8 +29,10 @@ def collect() -> int:
         try:
             found = source.collect()
             collected.extend(found)
-            report[source.NAME] = {"ok": True, "count": len(found), "checked": now.isoformat(), "error": ""}
-            print(f"{source.NAME}: {len(found)}건")
+            warning = getattr(source, "warning", "")  # 일부 목록만 실패한 경우
+            report[source.NAME] = {"ok": True, "count": len(found), "checked": now.isoformat(),
+                                   "error": warning[:200]}
+            print(f"{source.NAME}: {len(found)}건" + (f" (일부 실패: {warning})" if warning else ""))
         except Exception as e:  # 한 기관이 실패해도 나머지는 계속한다
             failed += 1
             before = report.get(source.NAME, {})

@@ -189,7 +189,8 @@ footer a { color: var(--accent); }
     Object.keys(D.sources).forEach(function (name, i) {
       var s = D.sources[name];
       if (i) meta.appendChild(document.createTextNode(' · '));
-      if (s.ok) meta.appendChild(document.createTextNode(name + ' ' + s.count));
+      if (s.ok && s.error) meta.appendChild(el('span', 'bad', name + ' ' + s.count + '(일부 실패)'));
+      else if (s.ok) meta.appendChild(document.createTextNode(name + ' ' + s.count));
       else meta.appendChild(el('span', 'bad', name + ' 수집 실패(이전 자료)'));
     });
   })();
