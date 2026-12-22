@@ -1,36 +1,43 @@
-"""알림에 보낼 글을 만든다."""
+"""알림에 보낼 글을 만든다. 채널마다 줄 모양과 길이 제한만 다르다."""
 from __future__ import annotations
 
 from datetime import date
-from typing import Iterable, List, Optional
+from typing import Callable, Iterable, List, Optional
 
 from core.classify import effective_status
 
 LIMIT = 3800  # 텔레그램 한 메시지 4096자 제한보다 여유 있게
+Line = Callable[[dict, date], str]
 
 
 def _short(d: str) -> str:
     return d[5:].replace("-", ".")
 
 
+def where_text(n: dict) -> str:
+    return "·".join(x for x in (n["source"], n.get("type") or n["supply"], n.get("region")) if x)
+
+
+def when_text(n: dict, today: date) -> str:
+    if not n.get("deadline"):
+        return "마감일은 원문 확인"
+    left = (date.fromisoformat(n["deadline"]) - today).days
+    d_day = "오늘 마감" if left == 0 else f"D-{left}"
+    if n.get("apply_start") and today.isoformat() < n["apply_start"]:
+        return f"접수 {_short(n['apply_start'])}~{_short(n['deadline'])}"
+    return f"마감 {_short(n['deadline'])} ({d_day})"
+
+
 def line(n: dict, today: date) -> str:
-    where = "·".join(x for x in (n["source"], n.get("type") or n["supply"], n.get("region")) if x)
-    if n.get("apply_start") and n.get("deadline"):
-        when = f"접수 {_short(n['apply_start'])}~{_short(n['deadline'])}"
-    elif n.get("deadline"):
-        left = (date.fromisoformat(n["deadline"]) - today).days
-        when = f"마감 {_short(n['deadline'])} (D-{left})" if left > 0 else f"마감 {_short(n['deadline'])} (오늘)"
-    else:
-        when = "마감일은 원문 확인"
-    return f"[{where}] {n['title']}\n{when}\n{n['url']}"
+    return f"[{where_text(n)}] {n['title']}\n{when_text(n, today)}\n{n['url']}"
 
 
-def chunks(header: str, lines: Iterable[str]) -> List[str]:
+def chunks(header: str, lines: Iterable[str], limit: int = LIMIT) -> List[str]:
     """머리말과 공고 줄들을 길이 제한에 맞춰 여러 메시지로 나눈다."""
     out: List[str] = []
     current = header
     for item in lines:
-        if len(current) + len(item) + 2 > LIMIT:
+        if len(current) + len(item) + 2 > limit:
             out.append(current)
             current = header + " (이어서)"
         current += "\n\n" + item
@@ -48,23 +55,29 @@ def wanted(n: dict, regions: Optional[List[str]], targets: Optional[List[str]]) 
     return True
 
 
-def new_messages(notices: List[dict], today: date) -> List[str]:
-    if not notices:
-        return []
-    return chunks(f"새 공고 {len(notices)}건", (line(n, today) for n in notices))
-
-
-def deadline_messages(notices: List[dict], today: date, within: int = 3) -> List[str]:
-    """오늘부터 within 일 안에 마감하는, 아직 열려 있는 공고."""
+def closing_soon(notices: List[dict], today: date, within: int = 3) -> List[dict]:
+    """오늘부터 within 일 안에 마감하는, 접수가 이미 열린 공고. 마감 빠른 순."""
     soon = []
     for n in notices:
         if not n.get("deadline"):
             continue
         left = (date.fromisoformat(n["deadline"]) - today).days
-        if 0 <= left <= within and effective_status(n.get("raw_status", ""), n.get("apply_start"),
-                                                   n["deadline"], today) != "마감":
+        status = effective_status(n.get("raw_status", ""), n.get("apply_start"), n["deadline"], today)
+        if 0 <= left <= within and status != "마감":
             soon.append(n)
+    return sorted(soon, key=lambda n: n["deadline"])
+
+
+def new_messages(notices: List[dict], today: date, fmt: Line = line, limit: int = LIMIT,
+                 header: Callable[[str], str] = str) -> List[str]:
+    if not notices:
+        return []
+    return chunks(header(f"새 공고 {len(notices)}건"), (fmt(n, today) for n in notices), limit)
+
+
+def deadline_messages(notices: List[dict], today: date, within: int = 3, fmt: Line = line,
+                      limit: int = LIMIT, header: Callable[[str], str] = str) -> List[str]:
+    soon = closing_soon(notices, today, within)
     if not soon:
         return []
-    soon.sort(key=lambda n: n["deadline"])
-    return chunks(f"{within}일 안에 마감 {len(soon)}건", (line(n, today) for n in soon))
+    return chunks(header(f"{within}일 안에 마감 {len(soon)}건"), (fmt(n, today) for n in soon), limit)

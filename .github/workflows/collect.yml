@@ -31,11 +31,13 @@ jobs:
       - name: 알림
         run: python main.py notify
         env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           NOTIFY_REGIONS: ${{ vars.NOTIFY_REGIONS }}
           NOTIFY_TARGETS: ${{ vars.NOTIFY_TARGETS }}
       - name: 수집 결과 저장
+        if: ${{ !cancelled() }}  # 알림이 실패해도 수집한 자료는 저장한다
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

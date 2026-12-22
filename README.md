@@ -17,7 +17,7 @@ LH, GH, SH, 청약홈 네 곳의 공고 목록을 모아 한 페이지로 보여
 
 - **수집**: 네 기관의 목록을 읽어 `data/notices.json`에 쌓습니다. GitHub Actions가 하루 6번 실행합니다.
 - **페이지**: 마감이 가까운 순서로 보여주고, 대상(신혼부부·청년)·유형(임대·분양)·기관·지역으로 거릅니다.
-- **알림**: 새 공고 RSS(`feed.xml`)가 나옵니다. 텔레그램 채널 알림(새 공고, 3일 안에 마감)은 봇 토큰을 넣으면 켜집니다.
+- **알림**: 디스코드 채널(‘집봇’)이나 텔레그램으로 새 공고는 바로, 3일 안에 마감하는 공고는 매일 아침 첫 실행 때 보냅니다. 새 공고 RSS(`feed.xml`)도 나옵니다.
 
 기관별 수집 방법과 한계는 [docs/sources.md](docs/sources.md)에 있습니다.
 
@@ -32,8 +32,18 @@ python3 main.py notify    # 새 공고·마감 임박 알림 (텔레그램 설�
 python3 -m unittest discover -s tests
 ```
 
-텔레그램 알림을 켜려면 레포 Secrets에 `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`를 넣습니다.
-지역이나 대상을 좁히려면 Variables에 `NOTIFY_REGIONS`(예: `경기,서울`), `NOTIFY_TARGETS`(예: `신혼부부,청년`)를 넣습니다.
+### 알림 켜기
+
+**디스코드(집봇)**: 받을 채널의 설정 → 연동 → 웹후크에서 웹후크를 만들고 주소를 복사한 뒤, 레포 Secrets에 `DISCORD_WEBHOOK_URL`로 넣습니다.
+
+```bash
+gh secret set DISCORD_WEBHOOK_URL --repo ManSonCoding/mansonzip
+```
+
+**텔레그램**: Secrets에 `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`를 넣습니다.
+
+알림 범위는 Variables로 좁힙니다: `NOTIFY_REGIONS`(예: `경기,서울`), `NOTIFY_TARGETS`(예: `신혼부부,청년`). 비워 두면 전국·전체입니다.
+채널을 처음 연결한 실행에서는 인사 한 줄과 마감 임박 공고만 보내고, 이미 있던 공고는 새 공고로 보내지 않습니다.
 
 ## 폴더 구조
 
@@ -42,7 +52,7 @@ mansonzip/
 ├── main.py             # 실행 명령 (collect / build / notify / all)
 ├── collectors/         # 기관별 공고 수집기 (lh, gh, sh, applyhome)
 ├── core/               # 공통 공고 형식, 날짜·지역·대상 분류, 저장
-├── notify/             # 알림 글 만들기, 텔레그램 전송
+├── notify/             # 알림 글 만들기, 디스코드·텔레그램 전송
 ├── web/                # 공개 페이지 틀과 생성기
 ├── data/               # 수집한 공고 (Actions가 갱신해서 커밋)
 ├── docs/               # 기관별 수집 방법, 한계
