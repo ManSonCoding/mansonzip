@@ -9,11 +9,12 @@ LH, GH, SH 등 기관마다 따로 올라오는 공공주택·청약 공고를 �
 - 공공주택·청약 공고는 LH, GH, SH 등 기관별 사이트에 흩어져 있어서, 매일 여러 곳을 돌아보지 않으면 놓치기 쉽습니다.
 - 대상은 **신혼부부와 청년**입니다.
 - **분양과 임대(매입임대 포함)** 를 모두 다룹니다.
-- 이름 계열: [ManSonCoding](https://github.com/ManSonCoding) 계정의 맨손코딩, 맨손리딩(mansonreading), 맨손집(mansonzip).
+- 무료입니다.
+- [ManSonCoding](https://github.com/ManSonCoding)의 맨손 시리즈입니다: 맨손코딩, 맨손리딩(mansonreading), 맨손집(mansonzip).
 
 ## 현재 상태
 
-LH, GH, SH, 청약홈 네 곳의 공고 목록을 모아 한 페이지로 보여줍니다. 아직 공개 주소는 없습니다.
+LH, GH, SH, 청약홈 네 곳의 공고 목록을 모아 한 페이지로 보여줍니다.
 
 - **수집**: 네 기관의 목록을 읽어 `data/notices.json`에 쌓습니다. GitHub Actions가 하루 6번 실행합니다.
 - **페이지**: 마감이 가까운 순서로 보여주고, 대상(신혼부부·청년)·유형(임대·분양)·기관·지역으로 거릅니다.
@@ -62,8 +63,3 @@ mansonzip/
 
 흐름은 한 방향입니다: `collectors` → `core` → `notify` / `web`.
 기관을 늘릴 때는 `collectors`에 파일을 하나 만들고 `collectors/__init__.py`의 목록에 넣습니다.
-
-## 시작 전 확인할 것
-
-- [ ] 공개 주소 정하기 (private 레포의 GitHub Pages는 유료 플랜에서만 됨)
-- [ ] 공공데이터포털 API 인증키 받기 (화면 읽기보다 안정적)
