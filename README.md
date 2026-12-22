@@ -13,27 +13,47 @@ LH, GH, SH 등 기관마다 따로 올라오는 공공주택·청약 공고를 �
 
 ## 현재 상태
 
-레포와 폴더 뼈대만 있는 시작 단계입니다. 아직 동작하는 코드는 없습니다.
+LH, GH, SH, 청약홈 네 곳의 공고 목록을 모아 한 페이지로 보여줍니다. 아직 공개 주소는 없습니다.
 
-## 폴더 구조 (제안)
+- **수집**: 네 기관의 목록을 읽어 `data/notices.json`에 쌓습니다. GitHub Actions가 하루 6번 실행합니다.
+- **페이지**: 마감이 가까운 순서로 보여주고, 대상(신혼부부·청년)·유형(임대·분양)·기관·지역으로 거릅니다.
+- **알림**: 새 공고 RSS(`feed.xml`)가 나옵니다. 텔레그램 채널 알림(새 공고, 3일 안에 마감)은 봇 토큰을 넣으면 켜집니다.
+
+기관별 수집 방법과 한계는 [docs/sources.md](docs/sources.md)에 있습니다.
+
+## 실행
+
+파이썬 3.9 이상이면 되고, 따로 설치할 패키지는 없습니다.
+
+```bash
+python3 main.py collect   # 기관에서 공고를 받아 data/notices.json 에 합친다
+python3 main.py build     # site/index.html, site/feed.xml 을 만든다
+python3 main.py notify    # 새 공고·마감 임박 알림 (텔레그램 설정 시)
+python3 -m unittest discover -s tests
+```
+
+텔레그램 알림을 켜려면 레포 Secrets에 `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`를 넣습니다.
+지역이나 대상을 좁히려면 Variables에 `NOTIFY_REGIONS`(예: `경기,서울`), `NOTIFY_TARGETS`(예: `신혼부부,청년`)를 넣습니다.
+
+## 폴더 구조
 
 ```
 mansonzip/
-├── collectors/         # 기관별 공고 수집기 (LH, GH, SH, 청약홈 … 기관당 파일 하나)
-├── core/               # 공통 공고 형식, 정규화, 중복 제거, 대상(신혼부부·청년)·유형(분양·임대·매입임대) 분류
-├── notify/             # 알림 발송 (새 공고, 마감 임박)
-├── web/                # 공개 페이지 (공고 목록, 마감일 순)
-├── data/               # 테스트용 샘플 공고. 실제 수집본은 커밋하지 않음
-├── docs/               # 기관별 수집 방법, 결정 기록
-├── tests/
+├── main.py             # 실행 명령 (collect / build / notify / all)
+├── collectors/         # 기관별 공고 수집기 (lh, gh, sh, applyhome)
+├── core/               # 공통 공고 형식, 날짜·지역·대상 분류, 저장
+├── notify/             # 알림 글 만들기, 텔레그램 전송
+├── web/                # 공개 페이지 틀과 생성기
+├── data/               # 수집한 공고 (Actions가 갱신해서 커밋)
+├── docs/               # 기관별 수집 방법, 한계
+├── tests/              # 실제 목록 HTML 샘플로 하는 테스트
 └── .github/workflows/  # 예약 수집
 ```
 
 흐름은 한 방향입니다: `collectors` → `core` → `notify` / `web`.
-기관이 늘어나면 `collectors`에 파일만 추가하고, 나머지는 공통 형식만 봅니다.
-
-스택은 아직 정하지 않았습니다. 제안은 수집·분류는 Python, 공개 페이지는 정적 사이트입니다.
+기관을 늘릴 때는 `collectors`에 파일을 하나 만들고 `collectors/__init__.py`의 목록에 넣습니다.
 
 ## 시작 전 확인할 것
 
-- [ ] 기관별 수집 방법(공공데이터 API 여부, 이용 조건) 확인 후 `docs/`에 기록
+- [ ] 공개 주소 정하기 (private 레포의 GitHub Pages는 유료 플랜에서만 됨)
+- [ ] 공공데이터포털 API 인증키 받기 (화면 읽기보다 안정적)

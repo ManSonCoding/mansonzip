@@ -5,8 +5,5 @@
 __pycache__/
 *.pyc
 .venv/
-node_modules/
-dist/
-# 실제 수집본은 커밋하지 않는다 (샘플만 data/ 에 둔다)
-data/raw/
-data/*.db
+# 만들어지는 사이트는 커밋하지 않는다 (python3 main.py build 로 다시 만든다)
+site/
