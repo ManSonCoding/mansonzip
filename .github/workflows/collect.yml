@@ -8,6 +8,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: collect
@@ -28,14 +30,16 @@ jobs:
         run: python main.py collect
       - name: 사이트 생성
         run: python main.py build
+        env:
+          SITE_URL: https://mansoncoding.github.io/mansonzip/
       - name: 알림
         run: python main.py notify
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          NOTIFY_REGIONS: ${{ vars.NOTIFY_REGIONS }}
-          NOTIFY_TARGETS: ${{ vars.NOTIFY_TARGETS }}
+          NOTIFY_REGIONS: ${{ secrets.NOTIFY_REGIONS }}
+          NOTIFY_TARGETS: ${{ secrets.NOTIFY_TARGETS }}
       - name: 수집 결과 저장
         if: ${{ !cancelled() }}  # 알림이 실패해도 수집한 자료는 저장한다
         run: |
@@ -48,9 +52,21 @@ jobs:
             git commit -m "data: 공고 갱신"
             git push
           fi
-      - name: 사이트 파일 보관
-        uses: actions/upload-artifact@v4
+      - name: 사이트 올릴 준비
+        if: ${{ !cancelled() }}
+        uses: actions/upload-pages-artifact@v3
         with:
-          name: site
           path: site
-          retention-days: 7
+
+  deploy:
+    needs: collect
+    if: ${{ !cancelled() }}  # 알림만 실패한 경우에도 페이지는 갱신한다
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 페이지 공개
+        id: deployment
+        uses: actions/deploy-pages@v4
