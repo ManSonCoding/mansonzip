@@ -4,7 +4,7 @@ from datetime import date, datetime
 from core.classify import classify_targets, effective_status, normalize_region, parse_date, parse_period
 from core.htmltable import parse_rows, require_rows
 from core.models import Notice
-from core.store import KST, drop_superseded, merge
+from core.store import KST, drop_superseded, merge, minutes_since_update
 
 
 def notice(i, **kw):
@@ -82,6 +82,12 @@ class StoreTest(unittest.TestCase):
         all2, fresh = merge(all1, [], t1)  # 수집 실패로 아무것도 안 들어온 경우
         self.assertEqual(len(all2), 1)
         self.assertEqual(fresh, [])
+
+    def test_minutes_since_update(self):
+        now = datetime(2026, 12, 23, 10, 53, tzinfo=KST)
+        self.assertEqual(minutes_since_update({"updated": "2026-12-23T10:25:00+09:00"}, now), 28)
+        self.assertEqual(minutes_since_update({"updated": "2026-12-23T01:25:00+00:00"}, now), 28)  # 시간대가 달라도 같다
+        self.assertEqual(minutes_since_update({"updated": ""}, now), float("inf"))
 
     def test_drop_superseded(self):
         a = notice(1, title="20261207_부천시 행복주택 예비입주자 모집공고").to_dict()

@@ -4,6 +4,7 @@
   python3 main.py build     data/notices.json 으로 site/ 를 만든다
   python3 main.py notify    새 공고와 마감 임박 공고를 알린다 (텔레그램 설정 시)
   python3 main.py all       위 셋을 차례로
+  python3 main.py stale     마지막 수집이 2시간보다 오래됐으면 true, 아니면 false 를 출력한다
 """
 from __future__ import annotations
 
@@ -59,9 +60,20 @@ def notify() -> int:
     return run(DATA, STATE)
 
 
+STALE_MINUTES = 120  # 예비 예약 실행은 이보다 최근에 수집했으면 건너뛴다
+
+
+def stale() -> int:
+    from core import store
+
+    age = store.minutes_since_update(store.load(DATA), store.now_kst())
+    print("true" if age >= STALE_MINUTES else "false")
+    return 0
+
+
 def main(argv) -> int:
     commands = {"collect": [collect], "build": [build], "notify": [notify],
-                "all": [collect, build, notify]}
+                "all": [collect, build, notify], "stale": [stale]}
     if len(argv) != 2 or argv[1] not in commands:
         print(__doc__)
         return 2

@@ -17,6 +17,14 @@ def now_kst() -> datetime:
     return datetime.now(KST).replace(microsecond=0)
 
 
+def minutes_since_update(data: dict, now: datetime) -> float:
+    """마지막 수집 뒤 몇 분 지났는지. 수집한 적이 없으면 아주 큰 값."""
+    updated = data.get("updated")
+    if not updated:
+        return float("inf")
+    return (now - datetime.fromisoformat(updated)).total_seconds() / 60
+
+
 def load(path: Path) -> dict:
     if not path.exists():
         return {"updated": "", "sources": {}, "notices": []}
