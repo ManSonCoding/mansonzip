@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-23T13:23:58+09:00",
+ "updated": "2026-12-23T16:24:07+09:00",
  "sources": {
   "LH": {
    "ok": true,
-   "count": 81,
-   "checked": "2026-12-23T13:23:58+09:00",
+   "count": 76,
+   "checked": "2026-12-23T16:24:07+09:00",
    "error": ""
   },
   "GH": {
-   "ok": false,
-   "count": 0,
-   "checked": "2026-12-23T10:53:40+09:00",
-   "error": "임대주택 목록 실패: 요청 실패: https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do (<urlopen error timed out>); 매입임대 목록 실패: 요청 실패: https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do (<url"
+   "ok": true,
+   "count": 20,
+   "checked": "2026-12-23T16:24:07+09:00",
+   "error": ""
   },
   "SH": {
    "ok": true,
-   "count": 12,
-   "checked": "2026-12-23T13:23:58+09:00",
+   "count": 13,
+   "checked": "2026-12-23T16:24:07+09:00",
    "error": ""
   },
   "청약홈": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-23T13:23:58+09:00",
+   "checked": "2026-12-23T16:24:07+09:00",
    "error": ""
   }
  },
@@ -44,6 +44,50 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=2026000651",
    "first_seen": "2026-12-23T10:18:46+09:00",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "id": "SH:315316",
+   "source": "SH",
+   "title": "2026년 3차 행복주택 입주자 모집공고(2026.12.23. 공고)",
+   "supply": "임대",
+   "type": "행복주택",
+   "region": "서울",
+   "region_detail": "서울",
+   "posted": "2026-12-23",
+   "apply_start": null,
+   "deadline": null,
+   "announce": null,
+   "raw_status": "",
+   "kind": "모집",
+   "targets": [
+    "신혼부부",
+    "청년"
+   ],
+   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/view.do?seq=315316",
+   "first_seen": "2026-12-23T16:24:07+09:00",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "id": "LH:2015122300021238",
+   "source": "LH",
+   "title": "수원당수 A-5블록 신혼희망타운 행복주택 예비입주자 모집공고",
+   "supply": "임대",
+   "type": "행복주택(신혼희망)",
+   "region": "경기",
+   "region_detail": "경기도",
+   "posted": "2026-12-23",
+   "apply_start": null,
+   "deadline": "2027-01-07",
+   "announce": null,
+   "raw_status": "공고중",
+   "kind": "모집",
+   "targets": [
+    "신혼부부",
+    "청년"
+   ],
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021238&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
+   "first_seen": "2026-12-23T16:24:07+09:00",
    "last_seen": "2026-12-23"
   },
   {
