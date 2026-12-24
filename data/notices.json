@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-24T19:24:05+09:00",
+ "updated": "2026-12-24T22:24:20+09:00",
  "sources": {
   "LH": {
    "ok": true,
    "count": 73,
-   "checked": "2026-12-24T19:24:05+09:00",
+   "checked": "2026-12-24T22:24:20+09:00",
    "error": ""
   },
   "GH": {
-   "ok": false,
-   "count": 0,
-   "checked": "2026-12-24T16:24:23+09:00",
-   "error": "임대주택 목록 실패: 요청 실패: https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do (<urlopen error timed out>); 매입임대 목록 실패: 요청 실패: https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do (<url"
+   "ok": true,
+   "count": 20,
+   "checked": "2026-12-24T22:24:20+09:00",
+   "error": ""
   },
   "SH": {
    "ok": true,
    "count": 13,
-   "checked": "2026-12-24T19:24:05+09:00",
+   "checked": "2026-12-24T22:24:20+09:00",
    "error": ""
   },
   "청약홈": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-24T19:24:05+09:00",
+   "checked": "2026-12-24T22:24:20+09:00",
    "error": ""
   }
  },
@@ -227,6 +227,25 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021203&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "first_seen": "2026-12-24T10:24:07+09:00",
+   "last_seen": "2026-12-24"
+  },
+  {
+   "id": "GH:sr7155-949",
+   "source": "GH",
+   "title": "'26년 경기도형 창업특화주택 입주자 추가(2차) 모집 공고(운영기관 : 나눔과미래)",
+   "supply": "임대",
+   "type": "매입임대",
+   "region": "경기",
+   "region_detail": "경기도",
+   "posted": "2026-12-24",
+   "apply_start": null,
+   "deadline": null,
+   "announce": null,
+   "raw_status": "-",
+   "kind": "모집",
+   "targets": [],
+   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=949&pbanckndcd=01",
+   "first_seen": "2026-12-24T22:24:20+09:00",
    "last_seen": "2026-12-24"
   },
   {
