@@ -11,9 +11,12 @@ from core.store import drop_superseded
 
 TEMPLATE = Path(__file__).resolve().parent / "template.html"
 COUNTER = Path(__file__).resolve().parent / "counter.js"
-# GoatCounter 사이트 코드(주소가 abc.goatcounter.com 이면 "abc"). 비워 두면 이용자 수를 세지 않는다.
-COUNTER_CODE = ""
-COUNTER_NOTE = "  <p>이용자 수를 알기 위해 브라우저마다 한 달에 한 번 방문을 셉니다(GoatCounter, 쿠키 없음).</p>\n"
+# Google Analytics 측정 ID("G-"로 시작). 비워 두면 이용자 수를 세지 않는다.
+GA_ID = ""
+COUNTER_NOTE = (
+    '  <p>이용자 수를 알기 위해 Google Analytics를 씁니다. 쿠키를 저장하고 방문 기록을 Google에 보냅니다. '
+    '<a href="https://policies.google.com/technologies/partner-sites?hl=ko" target="_blank" rel="noopener">'
+    'Google의 정보 사용 방법</a> · <a id="count-toggle" href="#count-off">이 브라우저는 세지 않기</a></p>\n')
 PUBLIC_FIELDS = ["id", "source", "title", "supply", "type", "region", "region_detail", "posted",
                  "apply_start", "deadline", "announce", "raw_status", "targets", "url", "first_seen"]
 FEED_SIZE = 50
@@ -59,16 +62,17 @@ def feed_xml(data: dict, site_url: str = "") -> str:
     return "\n".join(out) + "\n"
 
 
-def with_counter(html: str, code: str) -> str:
-    script = f"<script>\n{COUNTER.read_text(encoding='utf-8').replace('__COUNTER_CODE__', code)}</script>\n" if code else ""
-    return html.replace("__COUNTER_NOTE__", COUNTER_NOTE if code else "").replace("__COUNTER__", script)
+def with_counter(html: str, ga_id: str) -> str:
+    code = COUNTER.read_text(encoding="utf-8").replace("__GA_ID__", ga_id)
+    script = f"<script>\n{code}</script>\n" if ga_id else ""
+    return html.replace("__COUNTER_NOTE__", COUNTER_NOTE if ga_id else "").replace("__COUNTER__", script)
 
 
 def build_site(data_path: Path, out_dir: Path) -> Path:
     data = public_data(json.loads(data_path.read_text(encoding="utf-8")))
     out_dir.mkdir(parents=True, exist_ok=True)
     embedded = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    html = with_counter(TEMPLATE.read_text(encoding="utf-8"), COUNTER_CODE).replace("__DATA__", embedded)
+    html = with_counter(TEMPLATE.read_text(encoding="utf-8"), GA_ID).replace("__DATA__", embedded)
     (out_dir / "index.html").write_text(html, encoding="utf-8")
     (out_dir / "notices.json").write_text(json.dumps(data, ensure_ascii=False) + "\n", encoding="utf-8")
     (out_dir / "feed.xml").write_text(feed_xml(data, os.environ.get("SITE_URL", "")), encoding="utf-8")

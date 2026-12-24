@@ -50,9 +50,9 @@ gh secret set DISCORD_WEBHOOK_URL --repo ManSonCoding/mansonzip
 
 ### 이용자 수 세기
 
-`web/build.py`의 `COUNTER_CODE`에 [GoatCounter](https://www.goatcounter.com) 사이트 코드를 넣으면, 브라우저마다 그달 첫 방문만 `monthly-2027-01` 같은 이벤트로 한 번 셉니다. 비워 두면 세지 않습니다.
+`web/build.py`의 `GA_ID`에 Google Analytics 측정 ID(`G-`로 시작)를 넣으면 이용자 수를 셉니다. 비워 두면 세지 않고, 페이지에 안내 문구도 나오지 않습니다. 광고용 기능은 끕니다.
 본인 기기는 페이지 주소 끝에 `#count-off`를 붙여 한 번 열면 빠집니다(`#count-on`으로 되돌림).
-한 사람이 여러 기기를 쓰거나 브라우저 저장 자료가 지워지면 더 세고, 광고 차단기를 쓰면 빠질 수 있습니다.
+한 사람이 여러 기기를 쓰거나 쿠키가 지워지면 더 세고, 광고 차단기를 쓰면 빠질 수 있습니다.
 
 ## 폴더 구조
 

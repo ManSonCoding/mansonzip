@@ -1,18 +1,30 @@
-// 월 이용자 수: 브라우저마다 그달 첫 방문만 GoatCounter 에 한 번 알린다. 쿠키와 외부 스크립트는 쓰지 않는다.
+// 이용자 수: Google Analytics(gtag.js). 공개 주소에서만 켜지고, 광고용 기능은 끈다.
 (function () {
-  if (location.hostname !== 'mansoncoding.github.io' || navigator.webdriver) return;
-  var KEY = 'mansonzip.counted';  // 마지막으로 센 달(예: 2027-01), 세지 않을 기기는 'off'
-  try {
-    // 만드는 사람의 기기: 주소 끝에 #count-off 를 붙여 한 번 열면 그 브라우저는 세지 않는다 (#count-on 으로 되돌림)
-    if (location.hash === '#count-off') localStorage.setItem(KEY, 'off');
-    if (location.hash === '#count-on') localStorage.removeItem(KEY);
-    var month = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Seoul' }).format(new Date()).slice(0, 7);
-    var last = localStorage.getItem(KEY);
-    if (last === 'off' || last === month) return;
-    localStorage.setItem(KEY, last || '');  // 저장이 막힌 브라우저는 방문마다 세게 되므로 여기서 그만둔다
-    var img = new Image();
-    img.onload = function () { try { localStorage.setItem(KEY, month); } catch (e) {} };
-    img.src = 'https://__COUNTER_CODE__.goatcounter.com/count?e=true&p=' + encodeURIComponent('monthly-' + month) +
-      '&rnd=' + Math.random().toString(36).slice(2);
-  } catch (e) {}
+  if (location.hostname !== 'mansoncoding.github.io') return;
+  var ID = '__GA_ID__', KEY = 'mansonzip.nocount', loaded = false;
+  function apply() {
+    // 세지 않을 브라우저: 주소 끝에 #count-off 를 붙여 한 번 연다 (#count-on 으로 되돌림)
+    var off = location.hash === '#count-off';
+    try {
+      if (off) localStorage.setItem(KEY, '1');
+      if (location.hash === '#count-on') localStorage.removeItem(KEY);
+      off = localStorage.getItem(KEY) === '1';
+    } catch (e) {}
+    window['ga-disable-' + ID] = off;
+    var link = document.getElementById('count-toggle');
+    link.textContent = off ? '이 브라우저는 세지 않는 중 (다시 세기)' : '이 브라우저는 세지 않기';
+    link.setAttribute('href', off ? '#count-on' : '#count-off');
+    if (off || loaded) return;
+    loaded = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
+    document.head.appendChild(s);
+  }
+  window.addEventListener('hashchange', apply);
+  apply();
 })();
