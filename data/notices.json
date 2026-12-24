@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-24T10:24:07+09:00",
+ "updated": "2026-12-24T13:24:14+09:00",
  "sources": {
   "LH": {
    "ok": true,
    "count": 70,
-   "checked": "2026-12-24T10:24:07+09:00",
+   "checked": "2026-12-24T13:24:14+09:00",
    "error": ""
   },
   "GH": {
    "ok": true,
-   "count": 20,
-   "checked": "2026-12-24T10:24:07+09:00",
-   "error": ""
+   "count": 10,
+   "checked": "2026-12-24T13:24:14+09:00",
+   "error": "매입임대 목록 실패: 요청 실패: https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do (<urlopen error timed out>)"
   },
   "SH": {
    "ok": true,
    "count": 13,
-   "checked": "2026-12-24T10:24:07+09:00",
+   "checked": "2026-12-24T13:24:14+09:00",
    "error": ""
   },
   "청약홈": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-24T10:24:07+09:00",
+   "checked": "2026-12-24T13:24:14+09:00",
    "error": ""
   }
  },
