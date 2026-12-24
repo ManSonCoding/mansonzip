@@ -1,32 +1,89 @@
 {
- "updated": "2026-12-24T13:24:14+09:00",
+ "updated": "2026-12-24T16:24:23+09:00",
  "sources": {
   "LH": {
    "ok": true,
    "count": 70,
-   "checked": "2026-12-24T13:24:14+09:00",
+   "checked": "2026-12-24T16:24:23+09:00",
    "error": ""
   },
   "GH": {
    "ok": true,
-   "count": 10,
-   "checked": "2026-12-24T13:24:14+09:00",
-   "error": "매입임대 목록 실패: 요청 실패: https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do (<urlopen error timed out>)"
+   "count": 20,
+   "checked": "2026-12-24T16:24:23+09:00",
+   "error": ""
   },
   "SH": {
    "ok": true,
    "count": 13,
-   "checked": "2026-12-24T13:24:14+09:00",
+   "checked": "2026-12-24T16:24:23+09:00",
    "error": ""
   },
   "청약홈": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-24T13:24:14+09:00",
+   "checked": "2026-12-24T16:24:23+09:00",
    "error": ""
   }
  },
  "notices": [
+  {
+   "id": "청약홈:2026000652",
+   "source": "청약홈",
+   "title": "서대문포레스트힐 중앙하이츠",
+   "supply": "분양",
+   "type": "민영주택",
+   "region": "서울",
+   "region_detail": "서울",
+   "posted": "2026-12-24",
+   "apply_start": "2027-01-04",
+   "deadline": "2027-01-07",
+   "announce": "2027-01-13",
+   "raw_status": "",
+   "kind": "모집",
+   "targets": [],
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000652&pblancNo=2026000652",
+   "first_seen": "2026-12-24T16:24:23+09:00",
+   "last_seen": "2026-12-24"
+  },
+  {
+   "id": "청약홈:2026000608",
+   "source": "청약홈",
+   "title": "디에이치 반포124",
+   "supply": "분양",
+   "type": "민영주택",
+   "region": "서울",
+   "region_detail": "서울",
+   "posted": "2026-12-24",
+   "apply_start": "2027-01-04",
+   "deadline": "2027-01-07",
+   "announce": "2027-01-13",
+   "raw_status": "",
+   "kind": "모집",
+   "targets": [],
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608",
+   "first_seen": "2026-12-24T16:24:23+09:00",
+   "last_seen": "2026-12-24"
+  },
+  {
+   "id": "청약홈:2026000534",
+   "source": "청약홈",
+   "title": "천안역 파크드림 리센트",
+   "supply": "분양",
+   "type": "민영주택",
+   "region": "충남",
+   "region_detail": "충남",
+   "posted": "2026-12-24",
+   "apply_start": "2027-01-18",
+   "deadline": "2027-01-20",
+   "announce": "2027-01-26",
+   "raw_status": "",
+   "kind": "모집",
+   "targets": [],
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000534&pblancNo=2026000534",
+   "first_seen": "2026-12-24T16:24:23+09:00",
+   "last_seen": "2026-12-24"
+  },
   {
    "id": "LH:2015122300021207",
    "source": "LH",
