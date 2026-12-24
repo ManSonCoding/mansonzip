@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-24T16:24:23+09:00",
+ "updated": "2026-12-24T19:24:05+09:00",
  "sources": {
   "LH": {
    "ok": true,
-   "count": 70,
-   "checked": "2026-12-24T16:24:23+09:00",
+   "count": 73,
+   "checked": "2026-12-24T19:24:05+09:00",
    "error": ""
   },
   "GH": {
-   "ok": true,
-   "count": 20,
+   "ok": false,
+   "count": 0,
    "checked": "2026-12-24T16:24:23+09:00",
-   "error": ""
+   "error": "임대주택 목록 실패: 요청 실패: https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do (<urlopen error timed out>); 매입임대 목록 실패: 요청 실패: https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do (<url"
   },
   "SH": {
    "ok": true,
    "count": 13,
-   "checked": "2026-12-24T16:24:23+09:00",
+   "checked": "2026-12-24T19:24:05+09:00",
    "error": ""
   },
   "청약홈": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-24T16:24:23+09:00",
+   "checked": "2026-12-24T19:24:05+09:00",
    "error": ""
   }
  },
@@ -82,6 +82,88 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000534&pblancNo=2026000534",
    "first_seen": "2026-12-24T16:24:23+09:00",
+   "last_seen": "2026-12-24"
+  },
+  {
+   "id": "SH:315491",
+   "source": "SH",
+   "title": "2026년 제2차 일반주택형 미리내집 입주자 모집공고(2026.12.24.)",
+   "supply": "임대",
+   "type": "",
+   "region": "서울",
+   "region_detail": "서울",
+   "posted": "2026-12-24",
+   "apply_start": null,
+   "deadline": null,
+   "announce": null,
+   "raw_status": "",
+   "kind": "모집",
+   "targets": [],
+   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/view.do?seq=315491",
+   "first_seen": "2026-12-24T19:24:05+09:00",
+   "last_seen": "2026-12-24"
+  },
+  {
+   "id": "LH:2015122300021227",
+   "source": "LH",
+   "title": "[전북지역본부]2026년 4차 신혼·신생아 매입임대주택Ⅱ(전세형) 예비입주자 모집공고",
+   "supply": "임대",
+   "type": "매입임대",
+   "region": "전북",
+   "region_detail": "전북특별자치도",
+   "posted": "2026-12-24",
+   "apply_start": null,
+   "deadline": "2027-01-06",
+   "announce": null,
+   "raw_status": "공고중",
+   "kind": "모집",
+   "targets": [
+    "신혼부부"
+   ],
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021227&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "first_seen": "2026-12-24T19:24:05+09:00",
+   "last_seen": "2026-12-24"
+  },
+  {
+   "id": "LH:2015122300021226",
+   "source": "LH",
+   "title": "[전북지역본부]2026년 4차 신혼·신생아 매입임대주택Ⅰ 예비입주자 모집공고",
+   "supply": "임대",
+   "type": "매입임대",
+   "region": "전북",
+   "region_detail": "전북특별자치도",
+   "posted": "2026-12-24",
+   "apply_start": null,
+   "deadline": "2027-01-06",
+   "announce": null,
+   "raw_status": "공고중",
+   "kind": "모집",
+   "targets": [
+    "신혼부부"
+   ],
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021226&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "first_seen": "2026-12-24T19:24:05+09:00",
+   "last_seen": "2026-12-24"
+  },
+  {
+   "id": "LH:2015122300021225",
+   "source": "LH",
+   "title": "[전북지역본부]2026년 4차 청년매입임대주택 예비입주자 모집공고",
+   "supply": "임대",
+   "type": "매입임대",
+   "region": "전북",
+   "region_detail": "전북특별자치도",
+   "posted": "2026-12-24",
+   "apply_start": null,
+   "deadline": "2027-01-06",
+   "announce": null,
+   "raw_status": "공고중",
+   "kind": "모집",
+   "targets": [
+    "청년"
+   ],
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021225&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "first_seen": "2026-12-24T19:24:05+09:00",
    "last_seen": "2026-12-24"
   },
   {
