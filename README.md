@@ -48,6 +48,12 @@ gh secret set DISCORD_WEBHOOK_URL --repo ManSonCoding/mansonzip
 알림 범위도 Secrets로 좁힙니다: `NOTIFY_REGIONS`(예: `경기,서울`), `NOTIFY_TARGETS`(예: `신혼부부,청년`). 비워 두면 전국·전체입니다.
 채널을 처음 연결한 실행에서는 인사 한 줄과 마감 임박 공고만 보내고, 이미 있던 공고는 새 공고로 보내지 않습니다.
 
+### 이용자 수 세기
+
+`web/build.py`의 `COUNTER_CODE`에 [GoatCounter](https://www.goatcounter.com) 사이트 코드를 넣으면, 브라우저마다 그달 첫 방문만 `monthly-2027-01` 같은 이벤트로 한 번 셉니다. 비워 두면 세지 않습니다.
+본인 기기는 페이지 주소 끝에 `#count-off`를 붙여 한 번 열면 빠집니다(`#count-on`으로 되돌림).
+한 사람이 여러 기기를 쓰거나 브라우저 저장 자료가 지워지면 더 세고, 광고 차단기를 쓰면 빠질 수 있습니다.
+
 ## 폴더 구조
 
 ```

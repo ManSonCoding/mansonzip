@@ -188,6 +188,17 @@ class BuildTest(unittest.TestCase):
             feed = xml.dom.minidom.parse(str(out / "feed.xml"))
             self.assertEqual(len(feed.getElementsByTagName("entry")), 2)
 
+    def test_counter(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            data, out = Path(tmp) / "notices.json", Path(tmp) / "site"
+            write(data, [n(1)])
+            for code in ("", "abc"):
+                with mock.patch("web.build.COUNTER_CODE", code):
+                    html = build_site(data, out).read_text(encoding="utf-8")
+                self.assertNotIn("__COUNTER", html)
+                self.assertEqual("https://abc.goatcounter.com/count" in html, bool(code))
+                self.assertEqual("한 달에 한 번 방문을 셉니다" in html, bool(code))
+
 
 if __name__ == "__main__":
     unittest.main()
