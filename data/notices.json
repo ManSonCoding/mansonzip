@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-26T04:29:15+09:00",
+ "updated": "2026-12-26T07:24:18+09:00",
  "sources": {
   "LH": {
    "ok": true,
    "count": 73,
-   "checked": "2026-12-26T04:29:15+09:00",
+   "checked": "2026-12-26T07:24:18+09:00",
    "error": ""
   },
   "GH": {
-   "ok": false,
-   "count": 0,
-   "checked": "2026-12-25T22:24:24+09:00",
-   "error": "임대주택 목록 실패: 요청 실패: https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do (<urlopen error timed out>); 매입임대 목록 실패: 요청 실패: https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do (<url"
+   "ok": true,
+   "count": 20,
+   "checked": "2026-12-26T07:24:18+09:00",
+   "error": ""
   },
   "SH": {
    "ok": true,
    "count": 13,
-   "checked": "2026-12-26T04:29:15+09:00",
+   "checked": "2026-12-26T07:24:18+09:00",
    "error": ""
   },
   "청약홈": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-26T04:29:15+09:00",
+   "checked": "2026-12-26T07:24:18+09:00",
    "error": ""
   }
  },
@@ -246,7 +246,7 @@
    "targets": [],
    "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=949&pbanckndcd=01",
    "first_seen": "2026-12-24T22:24:20+09:00",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "청약홈:2026000651",
@@ -1575,7 +1575,7 @@
    "targets": [],
    "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancDetailView.do?pbancNo=931&pbanckndcd=01",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "GH:sr7150-930",
@@ -1594,7 +1594,7 @@
    "targets": [],
    "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancDetailView.do?pbancNo=930&pbanckndcd=01",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "GH:sr7150-929",
@@ -1613,7 +1613,7 @@
    "targets": [],
    "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancDetailView.do?pbancNo=929&pbanckndcd=01",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "GH:sr7150-928",
@@ -1632,7 +1632,7 @@
    "targets": [],
    "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancDetailView.do?pbancNo=928&pbanckndcd=01",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "LH:2015122300021191",
@@ -1891,7 +1891,7 @@
    "targets": [],
    "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancDetailView.do?pbancNo=885&pbanckndcd=01",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "청약홈:2026000621",
@@ -2007,7 +2007,7 @@
    "targets": [],
    "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancDetailView.do?pbancNo=864&pbanckndcd=01",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "청약홈:2026000619",
@@ -2294,7 +2294,7 @@
    ],
    "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=855&pbanckndcd=01",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "청약홈:2026000611",
@@ -2354,7 +2354,7 @@
    ],
    "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancDetailView.do?pbancNo=844&pbanckndcd=01",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "LH:2015122300021105",
@@ -2601,7 +2601,7 @@
    "targets": [],
    "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=852&pbanckndcd=01",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "LH:2015122300021006",
