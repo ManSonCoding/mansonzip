@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-28T07:24:24+09:00",
+ "updated": "2026-12-28T10:24:14+09:00",
  "sources": {
   "LH": {
    "ok": true,
-   "count": 73,
-   "checked": "2026-12-28T07:24:24+09:00",
+   "count": 74,
+   "checked": "2026-12-28T10:24:14+09:00",
    "error": ""
   },
   "GH": {
-   "ok": false,
-   "count": 0,
-   "checked": "2026-12-28T03:37:26+09:00",
-   "error": "임대주택 목록 실패: 요청 실패: https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do (<urlopen error timed out>); 매입임대 목록 실패: 요청 실패: https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do (<url"
+   "ok": true,
+   "count": 20,
+   "checked": "2026-12-28T10:24:14+09:00",
+   "error": ""
   },
   "SH": {
    "ok": true,
    "count": 14,
-   "checked": "2026-12-28T07:24:24+09:00",
+   "checked": "2026-12-28T10:24:14+09:00",
    "error": ""
   },
   "청약홈": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-28T07:24:24+09:00",
+   "checked": "2026-12-28T10:24:14+09:00",
    "error": ""
   }
  },
@@ -63,6 +63,25 @@
    "targets": [],
    "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/view.do?seq=315262",
    "first_seen": "2026-12-28T03:37:26+09:00",
+   "last_seen": "2026-12-28"
+  },
+  {
+   "id": "LH:2015122300021241",
+   "source": "LH",
+   "title": "강원인제 통합공공임대주택 입주자 모집",
+   "supply": "임대",
+   "type": "통합공공임대",
+   "region": "강원",
+   "region_detail": "강원특별자치도",
+   "posted": "2026-12-28",
+   "apply_start": null,
+   "deadline": "2027-01-22",
+   "announce": null,
+   "raw_status": "공고중",
+   "kind": "모집",
+   "targets": [],
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021241&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+   "first_seen": "2026-12-28T10:24:14+09:00",
    "last_seen": "2026-12-28"
   },
   {
@@ -489,7 +508,7 @@
    "apply_start": null,
    "deadline": "2026-12-30",
    "announce": null,
-   "raw_status": "공고중",
+   "raw_status": "접수중",
    "kind": "모집",
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061239&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
@@ -584,7 +603,7 @@
    "apply_start": null,
    "deadline": "2026-12-30",
    "announce": null,
-   "raw_status": "공고중",
+   "raw_status": "접수중",
    "kind": "모집",
    "targets": [
     "신혼부부"
@@ -757,7 +776,7 @@
    "apply_start": null,
    "deadline": "2026-12-30",
    "announce": null,
-   "raw_status": "공고중",
+   "raw_status": "접수중",
    "kind": "모집",
    "targets": [
     "신혼부부",
@@ -912,7 +931,7 @@
    "apply_start": null,
    "deadline": "2026-12-30",
    "announce": null,
-   "raw_status": "공고중",
+   "raw_status": "접수중",
    "kind": "모집",
    "targets": [
     "청년"
@@ -933,7 +952,7 @@
    "apply_start": null,
    "deadline": "2026-12-30",
    "announce": null,
-   "raw_status": "공고중",
+   "raw_status": "접수중",
    "kind": "모집",
    "targets": [
     "신혼부부"
@@ -975,7 +994,7 @@
    "apply_start": null,
    "deadline": "2026-12-30",
    "announce": null,
-   "raw_status": "공고중",
+   "raw_status": "접수중",
    "kind": "모집",
    "targets": [
     "청년"
@@ -1037,7 +1056,7 @@
    "apply_start": null,
    "deadline": "2026-12-30",
    "announce": null,
-   "raw_status": "공고중",
+   "raw_status": "접수중",
    "kind": "모집",
    "targets": [
     "신혼부부",
@@ -1080,7 +1099,7 @@
    "apply_start": null,
    "deadline": "2026-12-29",
    "announce": null,
-   "raw_status": "공고중",
+   "raw_status": "접수중",
    "kind": "모집",
    "targets": [
     "신혼부부",
@@ -1102,7 +1121,7 @@
    "apply_start": null,
    "deadline": "2026-12-29",
    "announce": null,
-   "raw_status": "공고중",
+   "raw_status": "접수중",
    "kind": "모집",
    "targets": [
     "신혼부부",
@@ -1272,7 +1291,7 @@
    "apply_start": null,
    "deadline": "2026-12-29",
    "announce": null,
-   "raw_status": "공고중",
+   "raw_status": "접수중",
    "kind": "모집",
    "targets": [
     "신혼부부",
@@ -1294,7 +1313,7 @@
    "apply_start": null,
    "deadline": "2026-12-29",
    "announce": null,
-   "raw_status": "공고중",
+   "raw_status": "접수중",
    "kind": "모집",
    "targets": [
     "신혼부부",
@@ -1727,7 +1746,7 @@
    "apply_start": null,
    "deadline": "2026-12-31",
    "announce": null,
-   "raw_status": "공고중",
+   "raw_status": "접수중",
    "kind": "모집",
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021176&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
@@ -1826,7 +1845,7 @@
    "apply_start": null,
    "deadline": "2026-12-30",
    "announce": null,
-   "raw_status": "공고중",
+   "raw_status": "접수중",
    "kind": "모집",
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021181&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
