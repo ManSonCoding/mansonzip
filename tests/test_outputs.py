@@ -188,6 +188,18 @@ class BuildTest(unittest.TestCase):
             feed = xml.dom.minidom.parse(str(out / "feed.xml"))
             self.assertEqual(len(feed.getElementsByTagName("entry")), 2)
 
+    def test_counter(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            data, out = Path(tmp) / "notices.json", Path(tmp) / "site"
+            write(data, [n(1)])
+            for ga_id in ("", "G-TEST"):
+                with mock.patch("web.build.GA_ID", ga_id):
+                    html = build_site(data, out).read_text(encoding="utf-8")
+                self.assertNotIn("__COUNTER", html)
+                self.assertNotIn("__GA_ID__", html)
+                self.assertEqual("var ID = 'G-TEST'" in html, bool(ga_id))
+                self.assertEqual("쿠키를 저장하고" in html, bool(ga_id))
+
 
 if __name__ == "__main__":
     unittest.main()
