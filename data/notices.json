@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-28T22:24:41+09:00",
+ "updated": "2026-12-29T07:24:12+09:00",
  "sources": {
   "LH": {
    "ok": true,
-   "count": 75,
-   "checked": "2026-12-28T22:24:41+09:00",
+   "count": 74,
+   "checked": "2026-12-29T07:24:12+09:00",
    "error": ""
   },
   "GH": {
-   "ok": true,
-   "count": 20,
+   "ok": false,
+   "count": 0,
    "checked": "2026-12-28T22:24:41+09:00",
-   "error": ""
+   "error": "임대주택 목록 실패: 요청 실패: https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do (<urlopen error timed out>); 매입임대 목록 실패: 요청 실패: https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do (<url"
   },
   "SH": {
    "ok": true,
    "count": 15,
-   "checked": "2026-12-28T22:24:41+09:00",
+   "checked": "2026-12-29T07:24:12+09:00",
    "error": ""
   },
   "청약홈": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-28T22:24:41+09:00",
+   "checked": "2026-12-29T07:24:12+09:00",
    "error": ""
   }
  },
@@ -44,7 +44,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636",
    "first_seen": "2026-12-28T16:24:12+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "SH:315688",
@@ -65,7 +65,7 @@
    ],
    "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/view.do?seq=315688",
    "first_seen": "2026-12-28T19:24:05+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "SH:315686",
@@ -86,7 +86,7 @@
    ],
    "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/view.do?seq=315686",
    "first_seen": "2026-12-28T16:24:12+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "SH:315392",
@@ -105,7 +105,7 @@
    "targets": [],
    "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/view.do?seq=315392",
    "first_seen": "2026-12-28T03:37:26+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "SH:315262",
@@ -124,7 +124,7 @@
    "targets": [],
    "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/view.do?seq=315262",
    "first_seen": "2026-12-28T03:37:26+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021242",
@@ -143,7 +143,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021242&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
    "first_seen": "2026-12-28T16:24:12+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021241",
@@ -162,7 +162,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021241&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
    "first_seen": "2026-12-28T10:24:14+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000652",
@@ -181,7 +181,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000652&pblancNo=2026000652",
    "first_seen": "2026-12-24T16:24:23+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000608",
@@ -200,7 +200,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608",
    "first_seen": "2026-12-24T16:24:23+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000534",
@@ -219,7 +219,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000534&pblancNo=2026000534",
    "first_seen": "2026-12-24T16:24:23+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "SH:315491",
@@ -238,7 +238,7 @@
    "targets": [],
    "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/view.do?seq=315491",
    "first_seen": "2026-12-24T19:24:05+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021227",
@@ -259,7 +259,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021227&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "first_seen": "2026-12-24T19:24:05+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021226",
@@ -280,7 +280,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021226&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "first_seen": "2026-12-24T19:24:05+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021225",
@@ -301,7 +301,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021225&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "first_seen": "2026-12-24T19:24:05+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021207",
@@ -322,7 +322,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021207&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "first_seen": "2026-12-24T10:24:07+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021206",
@@ -343,7 +343,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021206&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "first_seen": "2026-12-24T10:24:07+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021203",
@@ -364,7 +364,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021203&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "first_seen": "2026-12-24T10:24:07+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "GH:sr7155-949",
@@ -402,7 +402,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=2026000651",
    "first_seen": "2026-12-23T10:18:46+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "SH:315316",
@@ -424,7 +424,7 @@
    ],
    "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/view.do?seq=315316",
    "first_seen": "2026-12-23T16:24:07+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021238",
@@ -446,7 +446,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021238&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
    "first_seen": "2026-12-23T16:24:07+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021237",
@@ -467,7 +467,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021237&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "first_seen": "2026-12-23T10:18:46+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021236",
@@ -488,7 +488,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021236&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "first_seen": "2026-12-23T10:18:46+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021235",
@@ -509,7 +509,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021235&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "first_seen": "2026-12-23T10:18:46+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021234",
@@ -530,7 +530,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021234&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "first_seen": "2026-12-23T10:18:46+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021143",
@@ -552,7 +552,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021143&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021142",
@@ -574,7 +574,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021142&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:0000061239",
@@ -593,7 +593,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061239&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000613",
@@ -612,7 +612,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "SH:315160",
@@ -631,7 +631,7 @@
    "targets": [],
    "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/view.do?seq=315160",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "SH:315155",
@@ -650,7 +650,7 @@
    "targets": [],
    "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/view.do?seq=315155",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021233",
@@ -669,7 +669,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021233&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021231",
@@ -690,7 +690,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021231&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000648",
@@ -709,7 +709,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000642",
@@ -728,7 +728,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000641",
@@ -747,7 +747,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000641&pblancNo=2026000641",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000628",
@@ -766,7 +766,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000620",
@@ -785,7 +785,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000616",
@@ -804,7 +804,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000569",
@@ -823,7 +823,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021229",
@@ -842,7 +842,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021229&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021228",
@@ -864,7 +864,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021228&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021170",
@@ -883,7 +883,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021170&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:0000061235",
@@ -902,7 +902,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061235&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000646",
@@ -921,7 +921,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000646&pblancNo=2026000646",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000645",
@@ -940,7 +940,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000645&pblancNo=2026000645",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000640",
@@ -959,7 +959,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000640&pblancNo=2026000640",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000623",
@@ -978,7 +978,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000623&pblancNo=2026000623",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "SH:315082",
@@ -997,7 +997,7 @@
    "targets": [],
    "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/view.do?seq=315082",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021221",
@@ -1018,7 +1018,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021221&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021218",
@@ -1039,7 +1039,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021218&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021217",
@@ -1060,7 +1060,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021217&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021216",
@@ -1081,7 +1081,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021216&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000634",
@@ -1100,7 +1100,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021215",
@@ -1122,7 +1122,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021215&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021178",
@@ -1144,7 +1144,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021178&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "SH:314905",
@@ -1165,7 +1165,7 @@
    ],
    "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/view.do?seq=314905",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021220",
@@ -1187,7 +1187,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021220&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021219",
@@ -1209,7 +1209,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021219&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021213",
@@ -1249,7 +1249,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021212&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021211",
@@ -1271,7 +1271,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021211&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021210",
@@ -1293,7 +1293,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021210&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021205",
@@ -1315,7 +1315,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021205&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021204",
@@ -1336,7 +1336,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021204&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021202",
@@ -1357,7 +1357,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021202&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021200",
@@ -1379,7 +1379,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021200&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021199",
@@ -1401,7 +1401,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021199&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021185",
@@ -1423,7 +1423,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021185&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:0000061234",
@@ -1442,7 +1442,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061234&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "SH:314821",
@@ -1463,7 +1463,7 @@
    ],
    "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/view.do?seq=314821",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "SH:314674",
@@ -1484,7 +1484,7 @@
    ],
    "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/view.do?seq=314674",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021209",
@@ -1503,7 +1503,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021209&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:0000061230",
@@ -1522,7 +1522,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061230&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000644",
@@ -1541,7 +1541,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000635",
@@ -1560,7 +1560,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000629",
@@ -1579,7 +1579,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000629&pblancNo=2026000629",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000624",
@@ -1598,7 +1598,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000624&pblancNo=2026000624",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000610",
@@ -1617,7 +1617,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000609",
@@ -1636,7 +1636,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000609&pblancNo=2026000609",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000606",
@@ -1655,7 +1655,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000606&pblancNo=2026000606",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000447",
@@ -1674,7 +1674,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000447&pblancNo=2026000447",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:0000061220",
@@ -1693,7 +1693,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061220&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "GH:sr7150-931",
@@ -1831,7 +1831,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021176&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021154",
@@ -1930,7 +1930,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021181&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021179",
@@ -1968,7 +1968,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021167&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "SH:314237",
@@ -2047,7 +2047,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000621&pblancNo=2026000621",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000617",
@@ -2066,7 +2066,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000595",
@@ -2085,7 +2085,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "SH:314336",
@@ -2125,7 +2125,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021169&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "GH:sr7150-864",
@@ -2163,7 +2163,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000547",
@@ -2182,7 +2182,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021116",
@@ -2220,7 +2220,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021159",
@@ -2239,7 +2239,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021159&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000612",
@@ -2258,7 +2258,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000612&pblancNo=2026000612",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000592",
@@ -2277,7 +2277,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000592&pblancNo=2026000592",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000589",
@@ -2296,7 +2296,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000589&pblancNo=2026000589",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000588",
@@ -2315,7 +2315,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000588&pblancNo=2026000588",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000574",
@@ -2334,7 +2334,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000574&pblancNo=2026000574",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000573",
@@ -2353,7 +2353,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000573&pblancNo=2026000573",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000572",
@@ -2372,7 +2372,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000572&pblancNo=2026000572",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000571",
@@ -2391,7 +2391,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000571&pblancNo=2026000571",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000570",
@@ -2410,7 +2410,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000570&pblancNo=2026000570",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "GH:sr7155-855",
@@ -2450,7 +2450,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000568",
@@ -2469,7 +2469,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000568&pblancNo=2026000568",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "GH:sr7150-844",
@@ -2548,7 +2548,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000598&pblancNo=2026000598",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000597",
@@ -2567,7 +2567,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000597&pblancNo=2026000597",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000596",
@@ -2586,7 +2586,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000596&pblancNo=2026000596",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000591",
@@ -2605,7 +2605,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000590",
@@ -2624,7 +2624,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000590&pblancNo=2026000590",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000510",
@@ -2643,7 +2643,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000510&pblancNo=2026000510",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000585",
@@ -2662,7 +2662,7 @@
    "targets": [],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000585&pblancNo=2026000585",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000575",
@@ -2719,7 +2719,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061216&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "GH:sr7155-852",
@@ -2795,7 +2795,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020823&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300020799",
@@ -2833,7 +2833,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020730&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300020988",
@@ -2852,7 +2852,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020988&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300020649",
@@ -2871,7 +2871,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020649&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300020581",
@@ -2890,7 +2890,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020581&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300020518",
@@ -2928,7 +2928,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020453&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:0000061145",
@@ -3004,7 +3004,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020248&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300020098",
@@ -3023,7 +3023,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020098&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300020090",
@@ -3042,7 +3042,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300020064",
@@ -3061,7 +3061,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020064&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300020037",
@@ -3080,7 +3080,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020037&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:0000061097",
@@ -3099,7 +3099,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061097&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:0000061096",
@@ -3118,7 +3118,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061096&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300019811",
@@ -3137,7 +3137,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019811&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300019551",
@@ -3158,7 +3158,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019551&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=17&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300019550",
@@ -3179,7 +3179,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019550&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=17&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300019546",
@@ -3198,7 +3198,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019546&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=17&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300019412",
@@ -3217,7 +3217,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019412&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300019376",
@@ -3238,7 +3238,7 @@
    ],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019376&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=17&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300019241",
@@ -3257,7 +3257,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019241&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300019312",
@@ -3276,7 +3276,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019312&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300019308",
@@ -3295,7 +3295,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019308&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300019307",
@@ -3314,7 +3314,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019307&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300019178",
@@ -3333,7 +3333,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019178&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300019177",
@@ -3352,7 +3352,7 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019177&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   }
  ]
 }
