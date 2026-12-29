@@ -1,32 +1,72 @@
 {
- "updated": "2026-12-29T07:24:12+09:00",
+ "updated": "2026-12-29T10:24:11+09:00",
  "sources": {
   "LH": {
    "ok": true,
-   "count": 74,
-   "checked": "2026-12-29T07:24:12+09:00",
+   "count": 75,
+   "checked": "2026-12-29T10:24:11+09:00",
    "error": ""
   },
   "GH": {
-   "ok": false,
-   "count": 0,
-   "checked": "2026-12-28T22:24:41+09:00",
-   "error": "임대주택 목록 실패: 요청 실패: https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do (<urlopen error timed out>); 매입임대 목록 실패: 요청 실패: https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do (<url"
+   "ok": true,
+   "count": 20,
+   "checked": "2026-12-29T10:24:11+09:00",
+   "error": ""
   },
   "SH": {
    "ok": true,
-   "count": 15,
-   "checked": "2026-12-29T07:24:12+09:00",
+   "count": 16,
+   "checked": "2026-12-29T10:24:11+09:00",
    "error": ""
   },
   "청약홈": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-29T07:24:12+09:00",
+   "checked": "2026-12-29T10:24:11+09:00",
    "error": ""
   }
  },
  "notices": [
+  {
+   "id": "SH:315678",
+   "source": "SH",
+   "title": "[청년형] 특화형 매입임대주택 입주자 모집 공고(운영기관 : 유니버설하우징협동조합)",
+   "supply": "임대",
+   "type": "매입임대",
+   "region": "서울",
+   "region_detail": "서울",
+   "posted": "2026-12-29",
+   "apply_start": null,
+   "deadline": null,
+   "announce": null,
+   "raw_status": "",
+   "kind": "모집",
+   "targets": [
+    "청년"
+   ],
+   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/view.do?seq=315678",
+   "first_seen": "2026-12-29T10:24:11+09:00",
+   "last_seen": "2026-12-29"
+  },
+  {
+   "id": "LH:2015122300021232",
+   "source": "LH",
+   "title": "문산당동1_(공임50년)예비입주자모집",
+   "supply": "임대",
+   "type": "공공임대",
+   "region": "경기",
+   "region_detail": "경기도",
+   "posted": "2026-12-29",
+   "apply_start": null,
+   "deadline": "2027-01-14",
+   "announce": null,
+   "raw_status": "공고중",
+   "kind": "모집",
+   "targets": [],
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021232&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+   "first_seen": "2026-12-29T10:24:11+09:00",
+   "last_seen": "2026-12-29"
+  },
   {
    "id": "청약홈:2026000636",
    "source": "청약홈",
@@ -383,7 +423,7 @@
    "targets": [],
    "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=949&pbanckndcd=01",
    "first_seen": "2026-12-24T22:24:20+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000651",
@@ -1263,7 +1303,7 @@
    "apply_start": null,
    "deadline": "2026-12-30",
    "announce": null,
-   "raw_status": "공고중",
+   "raw_status": "접수중",
    "kind": "모집",
    "targets": [
     "신혼부부",
@@ -1285,7 +1325,7 @@
    "apply_start": null,
    "deadline": "2026-12-30",
    "announce": null,
-   "raw_status": "공고중",
+   "raw_status": "접수중",
    "kind": "모집",
    "targets": [
     "신혼부부",
@@ -1415,7 +1455,7 @@
    "apply_start": null,
    "deadline": "2026-12-30",
    "announce": null,
-   "raw_status": "공고중",
+   "raw_status": "접수중",
    "kind": "모집",
    "targets": [
     "신혼부부",
@@ -1712,7 +1752,7 @@
    "targets": [],
    "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancDetailView.do?pbancNo=931&pbanckndcd=01",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "GH:sr7150-930",
@@ -1731,7 +1771,7 @@
    "targets": [],
    "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancDetailView.do?pbancNo=930&pbanckndcd=01",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "GH:sr7150-929",
@@ -1750,7 +1790,7 @@
    "targets": [],
    "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancDetailView.do?pbancNo=929&pbanckndcd=01",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "GH:sr7150-928",
@@ -1769,7 +1809,7 @@
    "targets": [],
    "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancDetailView.do?pbancNo=928&pbanckndcd=01",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021191",
@@ -1963,7 +2003,7 @@
    "apply_start": null,
    "deadline": "2026-12-30",
    "announce": null,
-   "raw_status": "공고중",
+   "raw_status": "접수중",
    "kind": "모집",
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021167&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
@@ -2028,7 +2068,7 @@
    "targets": [],
    "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancDetailView.do?pbancNo=885&pbanckndcd=01",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000621",
@@ -2144,7 +2184,7 @@
    "targets": [],
    "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancDetailView.do?pbancNo=864&pbanckndcd=01",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000619",
@@ -2431,7 +2471,7 @@
    ],
    "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=855&pbanckndcd=01",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "청약홈:2026000611",
@@ -2491,7 +2531,7 @@
    ],
    "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancDetailView.do?pbancNo=844&pbanckndcd=01",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021105",
@@ -2738,7 +2778,7 @@
    "targets": [],
    "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=852&pbanckndcd=01",
    "first_seen": "2026-12-22T22:58:22+09:00",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "id": "LH:2015122300021006",
