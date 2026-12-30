@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:28:59+09:00",
+ "updated": "2026-12-31T07:25:47+09:00",
  "sources": {
   "국토교통부": {
    "ok": true,
@@ -7,6 +7,15 @@
   }
  },
  "items": [
+  {
+   "id": "MOLIT:95092827",
+   "source": "국토교통부",
+   "title": "‘26년 11월 주택통계",
+   "posted": "2026-12-31",
+   "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092827",
+   "topic": "시장·제도",
+   "gyeonggi": false
+  },
   {
    "id": "MOLIT:95092824",
    "source": "국토교통부",
