@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-30T16:24:03+09:00",
+ "updated": "2026-12-30T18:46:02+09:00",
  "sources": {
   "LH": {
    "ok": true,
-   "count": 73,
-   "checked": "2026-12-30T16:24:03+09:00",
+   "count": 82,
+   "checked": "2026-12-30T18:46:02+09:00",
    "error": ""
   },
   "GH": {
    "ok": true,
-   "count": 20,
-   "checked": "2026-12-30T16:24:03+09:00",
-   "error": ""
+   "count": 10,
+   "checked": "2026-12-30T18:46:02+09:00",
+   "error": "임대주택 목록 실패: 요청 실패: https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do (<urlopen error timed out>)"
   },
   "SH": {
    "ok": true,
    "count": 15,
-   "checked": "2026-12-30T16:24:03+09:00",
+   "checked": "2026-12-30T18:46:02+09:00",
    "error": ""
   },
   "청약홈": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-30T16:24:03+09:00",
+   "checked": "2026-12-30T18:46:02+09:00",
    "error": ""
   }
  },
@@ -106,6 +106,126 @@
    "last_seen": "2026-12-30"
   },
   {
+   "id": "LH:2015122300021274",
+   "source": "LH",
+   "title": "[정정공고]세종시 분양전환형 든든전세주택 입주자 모집공고",
+   "supply": "임대",
+   "type": "매입임대",
+   "region": "세종",
+   "region_detail": "세종특별자치시",
+   "posted": "2026-12-30",
+   "apply_start": null,
+   "deadline": "2027-01-13",
+   "announce": null,
+   "raw_status": "공고중",
+   "kind": "모집",
+   "targets": [],
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021274&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "first_seen": "2026-12-30T18:46:02+09:00",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "LH:2015122300021269",
+   "source": "LH",
+   "title": "[기존임차인]세종시 분양전환형 든든전세주택 입주자 모집공고",
+   "supply": "임대",
+   "type": "매입임대",
+   "region": "세종",
+   "region_detail": "세종특별자치시",
+   "posted": "2026-12-30",
+   "apply_start": null,
+   "deadline": "2027-01-13",
+   "announce": null,
+   "raw_status": "공고중",
+   "kind": "모집",
+   "targets": [],
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021269&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "first_seen": "2026-12-30T18:46:02+09:00",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "LH:2015122300021268",
+   "source": "LH",
+   "title": "세종시 분양전환형 든든전세주택 입주자 모집공고",
+   "supply": "임대",
+   "type": "매입임대",
+   "region": "세종",
+   "region_detail": "세종특별자치시",
+   "posted": "2026-12-30",
+   "apply_start": null,
+   "deadline": "2027-01-13",
+   "announce": null,
+   "raw_status": "정정공고중",
+   "kind": "모집",
+   "targets": [],
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021268&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "first_seen": "2026-12-30T18:46:02+09:00",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "LH:2015122300021267",
+   "source": "LH",
+   "title": "[정정공고][전북지역본부]2026년 4차 신혼·신생아 매입임대주택Ⅱ(전세형) 예비입주자 모집공고",
+   "supply": "임대",
+   "type": "매입임대",
+   "region": "전북",
+   "region_detail": "전북특별자치도",
+   "posted": "2026-12-30",
+   "apply_start": null,
+   "deadline": "2027-01-06",
+   "announce": null,
+   "raw_status": "공고중",
+   "kind": "모집",
+   "targets": [
+    "신혼부부"
+   ],
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021267&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "first_seen": "2026-12-30T18:46:02+09:00",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "LH:2015122300021266",
+   "source": "LH",
+   "title": "[정정공고][전북지역본부]2026년 4차 신혼·신생아 매입임대주택Ⅰ 예비입주자 모집공고",
+   "supply": "임대",
+   "type": "매입임대",
+   "region": "전북",
+   "region_detail": "전북특별자치도",
+   "posted": "2026-12-30",
+   "apply_start": null,
+   "deadline": "2027-01-06",
+   "announce": null,
+   "raw_status": "공고중",
+   "kind": "모집",
+   "targets": [
+    "신혼부부"
+   ],
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021266&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "first_seen": "2026-12-30T18:46:02+09:00",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "LH:2015122300021265",
+   "source": "LH",
+   "title": "[정정공고][전북지역본부]2026년 4차 청년매입임대주택 예비입주자 모집공고",
+   "supply": "임대",
+   "type": "매입임대",
+   "region": "전북",
+   "region_detail": "전북특별자치도",
+   "posted": "2026-12-30",
+   "apply_start": null,
+   "deadline": "2027-01-06",
+   "announce": null,
+   "raw_status": "공고중",
+   "kind": "모집",
+   "targets": [
+    "청년"
+   ],
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021265&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "first_seen": "2026-12-30T18:46:02+09:00",
+   "last_seen": "2026-12-30"
+  },
+  {
    "id": "LH:2015122300021264",
    "source": "LH",
    "title": "[강원지역본부] 26년 4차 청년 매입임대주택 예비자 모집공고",
@@ -186,6 +306,27 @@
    "last_seen": "2026-12-30"
   },
   {
+   "id": "LH:2015122300021260",
+   "source": "LH",
+   "title": "[경기 군포·안산시] 26년 3차 기숙사형 청년주택 예비입주자 모집공고",
+   "supply": "임대",
+   "type": "매입임대",
+   "region": "경기",
+   "region_detail": "경기도",
+   "posted": "2026-12-30",
+   "apply_start": null,
+   "deadline": "2027-01-13",
+   "announce": null,
+   "raw_status": "공고중",
+   "kind": "모집",
+   "targets": [
+    "청년"
+   ],
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021260&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "first_seen": "2026-12-30T18:46:02+09:00",
+   "last_seen": "2026-12-30"
+  },
+  {
    "id": "LH:2015122300021259",
    "source": "LH",
    "title": "[강원지역본부] 26년 4차 신혼신생아1 매입임대주택 예비자 모집공고",
@@ -247,6 +388,65 @@
    "last_seen": "2026-12-30"
   },
   {
+   "id": "LH:2015122300021252",
+   "source": "LH",
+   "title": "[전남광주통합특별시 해남군] 일반 매입임대주택 예비입주자 모집 공고",
+   "supply": "임대",
+   "type": "매입임대",
+   "region": "전국",
+   "region_detail": "전국",
+   "posted": "2026-12-30",
+   "apply_start": null,
+   "deadline": "2027-01-15",
+   "announce": null,
+   "raw_status": "공고중",
+   "kind": "모집",
+   "targets": [],
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021252&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "first_seen": "2026-12-30T18:46:02+09:00",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "LH:2015122300021251",
+   "source": "LH",
+   "title": "[전남광주통합특별시 해남군] 다자녀 매입임대주택 예비입주자 모집 공고",
+   "supply": "임대",
+   "type": "매입임대",
+   "region": "전국",
+   "region_detail": "전국",
+   "posted": "2026-12-30",
+   "apply_start": null,
+   "deadline": "2027-01-15",
+   "announce": null,
+   "raw_status": "공고중",
+   "kind": "모집",
+   "targets": [],
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021251&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "first_seen": "2026-12-30T18:46:02+09:00",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "LH:2015122300021250",
+   "source": "LH",
+   "title": "[경기남부] 수원시 청년 매입임대주택 예비입주자 모집공고",
+   "supply": "임대",
+   "type": "매입임대",
+   "region": "경기",
+   "region_detail": "경기도",
+   "posted": "2026-12-30",
+   "apply_start": null,
+   "deadline": "2027-01-13",
+   "announce": null,
+   "raw_status": "공고중",
+   "kind": "모집",
+   "targets": [
+    "청년"
+   ],
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021250&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "first_seen": "2026-12-30T18:46:02+09:00",
+   "last_seen": "2026-12-30"
+  },
+  {
    "id": "LH:2015122300021249",
    "source": "LH",
    "title": "의왕초평 A-4블록 통합공공임대주택 최초 입주자 모집공고",
@@ -301,6 +501,48 @@
    "targets": [],
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021247&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026",
    "first_seen": "2026-12-30T16:24:03+09:00",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "LH:2015122300021246",
+   "source": "LH",
+   "title": "[경기남부] 신혼·신생아 매입임대주택Ⅱ(전세형) 예비입주자 모집공고",
+   "supply": "임대",
+   "type": "매입임대",
+   "region": "경기",
+   "region_detail": "경기도",
+   "posted": "2026-12-30",
+   "apply_start": null,
+   "deadline": "2027-01-13",
+   "announce": null,
+   "raw_status": "공고중",
+   "kind": "모집",
+   "targets": [
+    "신혼부부"
+   ],
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021246&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "first_seen": "2026-12-30T18:46:02+09:00",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "LH:2015122300021245",
+   "source": "LH",
+   "title": "[경기남부] 신혼·신생아 매입임대주택Ⅰ 예비입주자 모집공고",
+   "supply": "임대",
+   "type": "매입임대",
+   "region": "경기",
+   "region_detail": "경기도",
+   "posted": "2026-12-30",
+   "apply_start": null,
+   "deadline": "2027-01-13",
+   "announce": null,
+   "raw_status": "공고중",
+   "kind": "모집",
+   "targets": [
+    "신혼부부"
+   ],
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021245&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "first_seen": "2026-12-30T18:46:02+09:00",
    "last_seen": "2026-12-30"
   },
   {
@@ -707,7 +949,7 @@
    "apply_start": null,
    "deadline": "2027-01-06",
    "announce": null,
-   "raw_status": "공고중",
+   "raw_status": "정정공고중",
    "kind": "모집",
    "targets": [
     "신혼부부"
@@ -728,7 +970,7 @@
    "apply_start": null,
    "deadline": "2027-01-06",
    "announce": null,
-   "raw_status": "공고중",
+   "raw_status": "정정공고중",
    "kind": "모집",
    "targets": [
     "신혼부부"
@@ -749,7 +991,7 @@
    "apply_start": null,
    "deadline": "2027-01-06",
    "announce": null,
-   "raw_status": "공고중",
+   "raw_status": "정정공고중",
    "kind": "모집",
    "targets": [
     "청년"
