@@ -2,8 +2,8 @@
  "updated": "2026-12-30T18:49:58+09:00",
  "sources": {
   "국토교통부": {
-   "ok": true,
-   "error": ""
+   "ok": false,
+   "error": "요청 실패: https://www.molit.go.kr/USR/NEWS/m_71/lst.jsp?search_regdate_s=2026-10-01&search_regdate_e=2026-12-31&psize=50&lcmspage=1 (<urlopen error timed out>)"
   }
  },
  "items": [
