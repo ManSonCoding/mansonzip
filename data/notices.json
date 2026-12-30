@@ -1,32 +1,51 @@
 {
- "updated": "2026-12-30T07:24:24+09:00",
+ "updated": "2026-12-30T10:24:01+09:00",
  "sources": {
   "LH": {
    "ok": true,
-   "count": 71,
-   "checked": "2026-12-30T07:24:24+09:00",
+   "count": 72,
+   "checked": "2026-12-30T10:24:01+09:00",
    "error": ""
   },
   "GH": {
    "ok": true,
    "count": 20,
-   "checked": "2026-12-30T07:24:24+09:00",
+   "checked": "2026-12-30T10:24:01+09:00",
    "error": ""
   },
   "SH": {
    "ok": true,
    "count": 15,
-   "checked": "2026-12-30T07:24:24+09:00",
+   "checked": "2026-12-30T10:24:01+09:00",
    "error": ""
   },
   "청약홈": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-30T07:24:24+09:00",
+   "checked": "2026-12-30T10:24:01+09:00",
    "error": ""
   }
  },
  "notices": [
+  {
+   "id": "LH:2015122300021253",
+   "source": "LH",
+   "title": "경남 함양군 서하면 다자녀 매입임대주택 예비입주자 모집공고",
+   "supply": "임대",
+   "type": "매입임대",
+   "region": "전국",
+   "region_detail": "전국",
+   "posted": "2026-12-30",
+   "apply_start": null,
+   "deadline": "2027-01-15",
+   "announce": null,
+   "raw_status": "공고중",
+   "kind": "모집",
+   "targets": [],
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021253&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "first_seen": "2026-12-30T10:24:01+09:00",
+   "last_seen": "2026-12-30"
+  },
   {
    "id": "SH:315678",
    "source": "SH",
