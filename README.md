@@ -20,6 +20,7 @@ LH, GH, SH, 청약홈 네 곳의 공고 목록을 모아 한 페이지로 보여
 
 - **수집**: 네 기관의 목록을 읽어 `data/notices.json`에 쌓습니다. GitHub Actions가 하루 6번(한국 시간 07시대부터 3시간 간격) 실행하고, 그때마다 페이지도 새로 올립니다. 깨우는 방법은 [docs/sources.md](docs/sources.md)의 "실행 주기"에 있습니다.
 - **페이지**: 마감이 가까운 순서로 보여주고, 대상(신혼부부·청년)·유형(임대·분양)·기관·지역으로 거릅니다.
+- **소식**: `news.html`은 국토교통부 보도자료 가운데 주택·청약·임대 관련 글을 제목, 날짜, 원문 링크로 보여줍니다. 본문은 싣지 않습니다.
 - **당수 미리보기**: `web/dangsu.html`은 수원 당수지구가 다 지어진 모습을 보는 3차원 지도입니다. 도면을 보고 다시 그린 예시라 공식 자료가 아니고, 출처는 페이지 아래에 있습니다. 완성된 파일이라 빌드할 때 그대로 복사합니다.
 - **알림**: 디스코드 채널(‘집봇’)이나 텔레그램으로 새 공고는 바로, 3일 안에 마감하는 공고는 매일 아침 첫 실행 때 보냅니다. 새 공고 RSS(`feed.xml`)도 나옵니다.
 
@@ -31,6 +32,7 @@ LH, GH, SH, 청약홈 네 곳의 공고 목록을 모아 한 페이지로 보여
 
 ```bash
 python3 main.py collect   # 기관에서 공고를 받아 data/notices.json 에 합친다
+python3 main.py news      # 정부 보도자료를 받아 data/news.json 에 합친다
 python3 main.py build     # site/index.html, site/feed.xml 을 만든다
 python3 main.py notify    # 새 공고·마감 임박 알림 (텔레그램 설정 시)
 python3 -m unittest discover -s tests
@@ -54,7 +56,7 @@ gh secret set DISCORD_WEBHOOK_URL --repo ManSonCoding/mansonzip
 ```
 mansonzip/
 ├── main.py             # 실행 명령 (collect / build / notify / all)
-├── collectors/         # 기관별 공고 수집기 (lh, gh, sh, applyhome)
+├── collectors/         # 기관별 공고 수집기 (lh, gh, sh, applyhome)와 보도자료 수집기(molit)
 ├── core/               # 공통 공고 형식, 날짜·지역·대상 분류, 저장
 ├── notify/             # 알림 글 만들기, 디스코드·텔레그램 전송
 ├── web/                # 공개 페이지 틀과 생성기

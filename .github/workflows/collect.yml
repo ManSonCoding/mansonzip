@@ -55,6 +55,8 @@ jobs:
         run: python -m unittest discover -s tests
       - name: 수집
         run: python main.py collect
+      - name: 부동산 소식 수집
+        run: python main.py news
       - name: 사이트 생성
         run: python main.py build
         env:
@@ -72,7 +74,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/notices.json data/notify_state.json
+          git add data/notices.json data/notify_state.json data/news.json
           if git diff --cached --quiet; then
             echo "바뀐 내용 없음"
           else

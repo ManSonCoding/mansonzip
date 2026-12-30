@@ -1,4 +1,4 @@
-"""data/notices.json 으로 정적 사이트(site/)를 만든다: index.html, notices.json, feed.xml, dangsu.html."""
+"""data/ 의 자료로 정적 사이트(site/)를 만든다: index.html, news.html, dangsu.html, notices.json, feed.xml."""
 from __future__ import annotations
 
 import json
@@ -8,10 +8,14 @@ from pathlib import Path
 from typing import List
 from xml.sax.saxutils import escape
 
+from core.news import TOPICS
 from core.store import drop_superseded
 
 TEMPLATE = Path(__file__).resolve().parent / "template.html"
 DANGSU = Path(__file__).resolve().parent / "dangsu.html"  # 당수 미리보기: 완성된 한 장짜리 페이지를 그대로 복사한다
+NEWS_TEMPLATE = Path(__file__).resolve().parent / "news.html"
+PAGES = [("index.html", "공고"), ("news.html", "소식"),
+         ("dangsu.html", "당수 미리보기")]  # 머리말 메뉴. 페이지를 늘리면 여기에 넣는다
 PUBLIC_FIELDS = ["id", "source", "title", "supply", "type", "region", "region_detail", "posted",
                  "apply_start", "deadline", "announce", "raw_status", "targets", "url", "first_seen"]
 FEED_SIZE = 50
@@ -57,12 +61,33 @@ def feed_xml(data: dict, site_url: str = "") -> str:
     return "\n".join(out) + "\n"
 
 
+def nav(current: str) -> str:
+    links = "".join(f'<a href="{href}"' + (' aria-current="page"' if href == current else "") + f">{name}</a>"
+                    for href, name in PAGES)
+    return f'<nav class="pages" aria-label="페이지">{links}</nav>'
+
+
+def embed(data: dict) -> str:
+    return json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+
+
+def news_page(news_path: Path, style: str) -> str:
+    news = {"updated": "", "sources": {}, "items": []}
+    if news_path.exists():
+        news = json.loads(news_path.read_text(encoding="utf-8"))
+    data = {**news, "topics": [name for name, _ in TOPICS]}
+    html = NEWS_TEMPLATE.read_text(encoding="utf-8")
+    return html.replace("__STYLE__", style).replace("__NAV__", nav("news.html")).replace("__DATA__", embed(data))
+
+
 def build_site(data_path: Path, out_dir: Path) -> Path:
     data = public_data(json.loads(data_path.read_text(encoding="utf-8")))
     out_dir.mkdir(parents=True, exist_ok=True)
-    embedded = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    html = TEMPLATE.read_text(encoding="utf-8").replace("__DATA__", embedded)
+    template = TEMPLATE.read_text(encoding="utf-8")
+    html = template.replace("__NAV__", nav("index.html")).replace("__DATA__", embed(data))
     (out_dir / "index.html").write_text(html, encoding="utf-8")
+    style = template.split("<style>\n", 1)[1].split("\n</style>", 1)[0]  # 모양은 첫 페이지와 같이 쓴다
+    (out_dir / "news.html").write_text(news_page(data_path.with_name("news.json"), style), encoding="utf-8")
     (out_dir / "notices.json").write_text(json.dumps(data, ensure_ascii=False) + "\n", encoding="utf-8")
     (out_dir / "feed.xml").write_text(feed_xml(data, os.environ.get("SITE_URL", "")), encoding="utf-8")
     shutil.copyfile(DANGSU, out_dir / "dangsu.html")
