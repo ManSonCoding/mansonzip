@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:25:46+09:00",
+ "updated": "2026-12-31T05:28:59+09:00",
  "sources": {
   "국토교통부": {
    "ok": true,
@@ -428,15 +428,6 @@
    "posted": "2026-10-12",
    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092490",
    "topic": "임대",
-   "gyeonggi": false
-  },
-  {
-   "id": "MOLIT:95092476",
-   "source": "국토교통부",
-   "title": "<주택 신속공급 방안(8.13) 후속조치> 공공재개발 이주비 및 사업비 이차보전 지원 확대",
-   "posted": "2026-10-01",
-   "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092476",
-   "topic": "공급·개발",
    "gyeonggi": false
   }
  ]
