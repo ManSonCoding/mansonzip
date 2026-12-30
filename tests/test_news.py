@@ -1,5 +1,7 @@
+import http.server
 import json
 import tempfile
+import threading
 import unittest
 from datetime import datetime
 from pathlib import Path
@@ -7,6 +9,7 @@ from unittest import mock
 
 import main
 from collectors import molit
+from core.http import cookie_opener, fetch
 from core.news import News, merge
 from core.store import KST
 from web.build import build_site
@@ -25,6 +28,30 @@ class NewsTest(unittest.TestCase):
         self.assertEqual((n.posted, n.topic, n.gyeonggi), ("2026-12-30", "임대", False))
         self.assertEqual(n.url, "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092819")
         self.assertEqual(found[1].topic, "공급·개발")
+
+    def test_cookie_redirect(self):
+        """국토교통부처럼 쿠키를 심고 같은 주소로 되돌리는 서버."""
+        class Handler(http.server.BaseHTTPRequestHandler):
+            def do_GET(self):
+                ok = "k=1" in self.headers.get("Cookie", "")
+                self.send_response(200 if ok else 307)
+                if not ok:
+                    self.send_header("Location", self.path)
+                    self.send_header("Set-Cookie", "k=1")
+                self.end_headers()
+                self.wfile.write(b"ok" if ok else b"")
+
+            def log_message(self, *args):
+                pass
+
+        server = http.server.HTTPServer(("127.0.0.1", 0), Handler)
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        try:
+            url = f"http://127.0.0.1:{server.server_port}/x"
+            self.assertEqual(fetch(url, retries=0, opener=cookie_opener()), "ok")
+        finally:
+            server.shutdown()
+            server.server_close()
 
     def test_changed_page_is_an_error(self):
         with mock.patch.object(molit, "fetch", return_value="<html></html>"):

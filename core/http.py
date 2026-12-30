@@ -16,9 +16,14 @@ MIN_GAP = 1.0  # 같은 실행 안에서 요청 사이에 두는 간격(초)
 _last_request = 0.0
 
 
+def cookie_opener() -> urllib.request.OpenerDirector:
+    """쿠키를 심고 같은 주소로 되돌리는 사이트용."""
+    return urllib.request.build_opener(urllib.request.HTTPCookieProcessor())
+
+
 def fetch(url: str, data: Optional[Dict[str, str]] = None, referer: Optional[str] = None,
-          retries: int = 2) -> str:
-    """GET(또는 data가 있으면 POST)으로 받아 글자로 돌려준다."""
+          retries: int = 2, opener: Optional[urllib.request.OpenerDirector] = None) -> str:
+    """GET(또는 data가 있으면 POST)으로 받아 글자로 돌려준다. 쿠키가 필요한 곳은 cookie_opener() 를 넘긴다."""
     global _last_request
     body = urllib.parse.urlencode(data).encode("utf-8") if data is not None else None
     headers = {"User-Agent": USER_AGENT, "Accept-Language": "ko-KR,ko;q=0.9"}
@@ -31,7 +36,7 @@ def fetch(url: str, data: Optional[Dict[str, str]] = None, referer: Optional[str
             time.sleep(wait)
         try:
             req = urllib.request.Request(url, data=body, headers=headers)
-            with urllib.request.urlopen(req, timeout=TIMEOUT) as res:
+            with (opener.open if opener else urllib.request.urlopen)(req, timeout=TIMEOUT) as res:
                 raw = res.read()
                 charset = res.headers.get_content_charset() or "utf-8"
             _last_request = time.monotonic()

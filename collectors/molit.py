@@ -7,7 +7,7 @@ from typing import List
 
 from core.classify import parse_date
 from core.htmltable import parse_rows, require_rows
-from core.http import fetch
+from core.http import cookie_opener, fetch
 from core.news import KEEP_DAYS, News, topic_of
 
 NAME = "국토교통부"
@@ -42,10 +42,11 @@ def collect(full: bool = False) -> List[News]:
     """평소에는 최근 한 쪽만, full 이면 보관 기간 전체를 읽는다."""
     today = date.today()
     start = today - timedelta(days=KEEP_DAYS)
+    opener = cookie_opener()  # 처음 부르면 쿠키를 주고 같은 주소로 되돌린다
     found: List[News] = []
     for page in range(1, (MAX_PAGES if full else 1) + 1):
         rows = parse(fetch(f"{BASE}/lst.jsp?search_regdate_s={start}&search_regdate_e={today + timedelta(days=1)}"
-                           f"&psize={PAGE_SIZE}&lcmspage={page}"))
+                           f"&psize={PAGE_SIZE}&lcmspage={page}", opener=opener))
         if page == 1:
             require_rows(rows, "국토교통부 보도자료")
         for field, n in rows:
