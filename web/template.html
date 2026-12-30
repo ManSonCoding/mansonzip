@@ -30,10 +30,11 @@ header.top { padding: 36px 0 20px; }
 h1 { margin: 0; font-size: 30px; letter-spacing: -0.02em; }
 h1 span { color: var(--accent); }
 .tag { margin: 4px 0 0; color: var(--sub); }
+nav.pages { margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 14px; font-size: 15px; }
+nav.pages a { color: var(--sub); text-decoration: none; padding-bottom: 2px; }
+nav.pages a[aria-current] { color: var(--ink); font-weight: 650; border-bottom: 2px solid var(--accent); }
 .meta { margin: 14px 0 0; font-size: 13px; color: var(--sub); }
 .meta b { color: var(--ink); font-weight: 600; }
-.more { margin: 10px 0 0; font-size: 15px; }
-.more a { color: var(--accent); font-weight: 600; }
 .meta .bad { color: var(--hot); }
 
 .filters {
@@ -98,8 +99,8 @@ footer a { color: var(--accent); }
   <div class="wrap">
     <h1>맨손<span>집</span></h1>
     <p class="tag">흩어진 공공주택·청약 공고를 한곳에서 놓치지 않게</p>
+    __NAV__
     <p class="meta" id="meta"></p>
-    <p class="more"><a href="dangsu.html">당수 미리보기: 다 지어진 동네를 걸어 보기</a></p>
   </div>
 </header>
 

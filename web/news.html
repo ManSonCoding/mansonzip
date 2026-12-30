@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>맨손집 — 부동산 소식</title>
+<meta name="description" content="청약·임대·주택 공급과 관련된 정부 보도자료를 제목과 원문 링크로 모아 봅니다.">
+<style>
+__STYLE__
+.card a.title { margin-bottom: 0; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>맨손<span>집</span></h1>
+    <p class="tag">청약·임대·주택 공급 관련 정부 보도자료</p>
+    __NAV__
+    <p class="meta" id="meta"></p>
+  </div>
+</header>
+<div class="filters">
+  <div class="wrap">
+    <div class="row" id="topics"><span class="label">주제</span>
+      <label class="check"><input type="checkbox" id="gg"> 경기·수도권만</label>
+    </div>
+  </div>
+</div>
+<main class="wrap">
+  <p id="count" aria-live="polite"></p>
+  <ol id="list"></ol>
+  <p id="empty" hidden>조건에 맞는 소식이 없습니다.</p>
+</main>
+<footer class="wrap">
+  <p>출처: 국토교통부 보도자료(공공누리). 제목과 날짜만 모았고, 제목을 누르면 원문으로 갑니다.</p>
+  <p>주제와 ‘경기·수도권’ 표시는 제목에 나온 말로만 붙입니다. 최근 90일 소식을 보여줍니다.</p>
+</footer>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var topic = '전체';
+  var gg = document.getElementById('gg');
+  var topics = document.getElementById('topics');
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+  var meta = document.getElementById('meta');
+  meta.appendChild(el('b', '', D.updated ? D.updated.slice(0, 16).replace('T', ' ') + ' 수집' : '아직 수집 전'));
+  Object.keys(D.sources).forEach(function (name) {
+    if (!D.sources[name].ok) meta.appendChild(el('span', 'bad', ' · ' + name + ' 수집 실패(이전 자료)'));
+  });
+  ['전체'].concat(D.topics).forEach(function (t) {
+    var b = el('button', 'chip', t);
+    b.type = 'button';
+    b.addEventListener('click', function () { topic = t; render(); });
+    topics.insertBefore(b, topics.querySelector('.check'));
+  });
+  gg.addEventListener('change', render);
+  function render() {
+    topics.querySelectorAll('.chip').forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.textContent === topic));
+    });
+    var shown = D.items.filter(function (n) {
+      return (topic === '전체' || n.topic === topic) && (!gg.checked || n.gyeonggi);
+    });
+    var list = document.getElementById('list');
+    list.textContent = '';
+    shown.forEach(function (n) {
+      var li = el('li', 'card');
+      var head = el('div', 'head');
+      head.appendChild(el('span', 'badge ok', n.topic));
+      if (n.gyeonggi) head.appendChild(el('span', 'badge mute', '경기·수도권'));
+      head.appendChild(el('span', 'src', n.source + ' · ' + n.posted.replace(/-/g, '.')));
+      li.appendChild(head);
+      var a = el('a', 'title', n.title);
+      a.href = n.url; a.target = '_blank'; a.rel = 'noopener';
+      li.appendChild(a);
+      list.appendChild(li);
+    });
+    document.getElementById('count').textContent = '소식 ' + shown.length + '건';
+    document.getElementById('empty').hidden = shown.length > 0;
+  }
+  render();
+})();
+</script>
+</body>
+</html>
