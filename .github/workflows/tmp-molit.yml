@@ -10,4 +10,8 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
-      - run: python3 main.py news && cat data/news.json
+      - run: |
+          U='https://www.molit.go.kr/USR/NEWS/m_71/lst.jsp?psize=50&lcmspage=1'
+          curl -s -m 20 -D - -o /tmp/a "$U" | sed -E 's/(=[A-Za-z0-9]{6})[A-Za-z0-9+/=_-]+/\1.../g'; head -c 600 /tmp/a; echo
+          curl -sL -m 20 --max-redirs 4 -c /tmp/j -b /tmp/j -o /tmp/b -w 'COOKIE %{http_code} %{num_redirects} %{size_download}\n' "$U"
+          grep -c bd_title /tmp/b
