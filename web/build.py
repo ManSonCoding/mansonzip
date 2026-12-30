@@ -1,8 +1,9 @@
-"""data/notices.json 으로 정적 사이트(site/)를 만든다: index.html, notices.json, feed.xml."""
+"""data/notices.json 으로 정적 사이트(site/)를 만든다: index.html, notices.json, feed.xml, dangsu.html."""
 from __future__ import annotations
 
 import json
 import os
+import shutil
 from pathlib import Path
 from typing import List
 from xml.sax.saxutils import escape
@@ -10,6 +11,7 @@ from xml.sax.saxutils import escape
 from core.store import drop_superseded
 
 TEMPLATE = Path(__file__).resolve().parent / "template.html"
+DANGSU = Path(__file__).resolve().parent / "dangsu.html"  # 당수 미리보기: 완성된 한 장짜리 페이지를 그대로 복사한다
 PUBLIC_FIELDS = ["id", "source", "title", "supply", "type", "region", "region_detail", "posted",
                  "apply_start", "deadline", "announce", "raw_status", "targets", "url", "first_seen"]
 FEED_SIZE = 50
@@ -63,4 +65,5 @@ def build_site(data_path: Path, out_dir: Path) -> Path:
     (out_dir / "index.html").write_text(html, encoding="utf-8")
     (out_dir / "notices.json").write_text(json.dumps(data, ensure_ascii=False) + "\n", encoding="utf-8")
     (out_dir / "feed.xml").write_text(feed_xml(data, os.environ.get("SITE_URL", "")), encoding="utf-8")
+    shutil.copyfile(DANGSU, out_dir / "dangsu.html")
     return out_dir / "index.html"

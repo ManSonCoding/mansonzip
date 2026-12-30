@@ -187,6 +187,11 @@ class BuildTest(unittest.TestCase):
             self.assertNotIn("last_seen", public["notices"][0])
             feed = xml.dom.minidom.parse(str(out / "feed.xml"))
             self.assertEqual(len(feed.getElementsByTagName("entry")), 2)
+            self.assertIn('href="dangsu.html"', html)
+            dangsu = (out / "dangsu.html").read_text(encoding="utf-8")
+            self.assertIn("OpenStreetMap", dangsu)  # 출처 표기가 빠지지 않는다
+            for word in ("출퇴근", "/*DATA*/", "/*FP*/"):
+                self.assertNotIn(word, dangsu)
 
 
 if __name__ == "__main__":
