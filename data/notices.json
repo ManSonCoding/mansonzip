@@ -1,32 +1,51 @@
 {
- "updated": "2026-12-31T07:24:24+09:00",
+ "updated": "2026-12-31T10:24:10+09:00",
  "sources": {
   "LH": {
    "ok": true,
-   "count": 79,
-   "checked": "2026-12-31T07:24:24+09:00",
+   "count": 80,
+   "checked": "2026-12-31T10:24:10+09:00",
    "error": ""
   },
   "GH": {
    "ok": true,
    "count": 20,
-   "checked": "2026-12-31T07:24:24+09:00",
+   "checked": "2026-12-31T10:24:10+09:00",
    "error": ""
   },
   "SH": {
    "ok": true,
-   "count": 15,
-   "checked": "2026-12-31T07:24:24+09:00",
+   "count": 14,
+   "checked": "2026-12-31T10:24:10+09:00",
    "error": ""
   },
   "청약홈": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-31T07:24:24+09:00",
+   "checked": "2026-12-31T10:24:10+09:00",
    "error": ""
   }
  },
  "notices": [
+  {
+   "id": "LH:2015122300021214",
+   "source": "LH",
+   "title": "완도중도 통합공공임대(고령자복지주택) 최초 입주자모집(2026.12.31.공고)",
+   "supply": "임대",
+   "type": "통합공공임대",
+   "region": "광주·전남",
+   "region_detail": "전남광주통합특별시",
+   "posted": "2026-12-31",
+   "apply_start": null,
+   "deadline": "2027-01-20",
+   "announce": null,
+   "raw_status": "공고중",
+   "kind": "모집",
+   "targets": [],
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021214&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+   "first_seen": "2026-12-31T10:24:10+09:00",
+   "last_seen": "2026-12-31"
+  },
   {
    "id": "청약홈:2026820016",
    "source": "청약홈",
